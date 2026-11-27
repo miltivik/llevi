@@ -17,8 +17,8 @@ Solo lo *Confirmada* es requisito. Una *Propuesta* no se convierte en requisito 
 | D-08 | GPS en segundo plano del repartidor | Pendiente de validación | Prototipo en dispositivo real |
 | D-09 | Proveedor de mapas/rutas/geocodificación | Pendiente de validación | Por evaluar |
 | D-10 | Modelo de negocio: suscripción y/o costo por pedido | Hipótesis agregada por Claude, **no decidida** | Validar con comercios |
-| D-11a | Mascota: nutria; personalidad equilibrada; concepto 3D con hoodie; se prefirió el primer concepto visual | Confirmada | Falta guardar la imagen de referencia en `design/references/` |
-| D-11b | Nombre "Llevi", paleta y tipografía | Provisional | Ver `06-visual-identity.md` |
+| D-11a | Mascota: nutria; personalidad equilibrada; concepto 3D con hoodie; se prefirió el primer concepto visual | Confirmada | Referencia guardada en `design/references/mascot/branding-sheet-v1.webp` |
+| D-11b | Nombre "Llevi", paleta y tipografía | Provisional | Paleta tomada de la hoja de branding; ver `06-visual-identity.md` |
 | D-12 | Tacuarembó como mercado inicial / lugar del piloto | Propuesta | No confirmado como decisión de hacer el piloto allí |
 
 ## Preguntas abiertas

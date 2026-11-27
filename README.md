@@ -16,6 +16,8 @@ Plataforma de gestión de pedidos y entregas para comercios de comida. Empezamos
 2. [`docs/01-scope-mvp.md`](docs/01-scope-mvp.md) — qué entra y qué no.
 3. [`docs/08-decisions-and-open-questions.md`](docs/08-decisions-and-open-questions.md) — qué está decidido y qué no.
 
+- [`prototype/`](prototype/) — maqueta visual clicable (abrir `prototype/index.html`).
+
 ## Índice de documentos
 
 | Doc | Estado |

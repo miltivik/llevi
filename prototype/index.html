@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Llevi — Prototipo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#133326; --green-2:#1d4a37; --lime:#aad422; --lime-soft:#e6f3bc; --sage:#5a8763;
+  --cream:#fee8cb; --bg:#f7f4ec; --card:#fff; --line:#e7e1d2; --ink:#16231d; --muted:#6a746d;
+  --warn:#d98a1f; --warn-soft:#fdf0d6; --err:#c4533b; --err-soft:#fbe3dd;
+  --r:16px; --shadow:0 1px 2px rgba(19,51,38,.06),0 6px 20px rgba(19,51,38,.06);
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Plus Jakarta Sans',Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:14px;line-height:1.4}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.top{background:var(--green);color:#fff;display:flex;align-items:center;gap:20px;padding:10px 20px;flex-wrap:wrap}
+.top img.logo{height:34px;filter:brightness(0) invert(1)}
+.tabs{display:flex;gap:6px;background:rgba(255,255,255,.08);padding:4px;border-radius:999px}
+.tabs button{padding:7px 16px;border-radius:999px;font-weight:600;color:#cfe0d3}
+.tabs button.on{background:var(--lime);color:var(--green)}
+.proto{margin-left:auto;font-size:12px;color:#cfe0d3;background:rgba(255,255,255,.08);padding:5px 12px;border-radius:999px}
+main{padding:20px;max-width:1400px;margin:0 auto}
+.view{display:none}.view.on{display:block}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);border:1px solid var(--line)}
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--lime-soft);color:var(--green)}
+.chip.warn{background:var(--warn-soft);color:#8a5a0b}.chip.err{background:var(--err-soft);color:var(--err)}.chip.gray{background:#eee9db;color:#555}.chip.dark{background:var(--green);color:#fff}
+.btn{padding:9px 16px;border-radius:12px;font-weight:700;background:var(--green);color:#fff}
+.btn:hover{background:var(--green-2)}.btn.lime{background:var(--lime);color:var(--green)}.btn.ghost{background:#efeadb;color:var(--green)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn.sm{padding:6px 11px;font-size:12.5px;border-radius:10px}
+h2{font-size:17px;font-weight:800}h3{font-size:14px;font-weight:800}
+.muted{color:var(--muted)}.small{font-size:12px}
+/* Panel */
+.panel{display:grid;grid-template-columns:200px 1fr;gap:16px;align-items:start}
+.side{padding:12px;display:flex;flex-direction:column;gap:4px;position:sticky;top:12px}
+.side img{width:100%;border-radius:12px;margin-bottom:6px}
+.side button{text-align:left;padding:10px 12px;border-radius:10px;font-weight:600;display:flex;justify-content:space-between}
+.side button.on{background:var(--lime-soft);color:var(--green)}
+.side .count{background:var(--green);color:#fff;border-radius:999px;font-size:11px;padding:1px 8px}
+.inbox{display:grid;grid-template-columns:270px 1fr 330px;gap:16px;align-items:start}
+.list .conv{display:flex;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);cursor:pointer;align-items:flex-start;width:100%;text-align:left}
+.list .conv.on{background:var(--lime-soft)}
+.avatar{width:36px;height:36px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.conv .t{display:flex;justify-content:space-between;font-weight:700}
+.conv .p{color:var(--muted);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:170px}
+.chat{display:flex;flex-direction:column;min-height:520px}
+.chat header{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.msgs{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1;background:#faf7ef;border-radius:0 0 var(--r) var(--r)}
+.msg{max-width:80%;padding:9px 12px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.msg.me{align-self:flex-end;background:var(--lime-soft);border-color:#d5e8a0}
+.msg .meta{font-size:11px;color:var(--muted);margin-top:3px}
+.audio{display:flex;align-items:center;gap:8px}
+.audio .bars{display:flex;gap:2px;align-items:center;height:18px}.audio .bars i{display:block;width:3px;background:var(--sage);border-radius:2px}
+.transcript{margin-top:6px;padding:6px 8px;background:#f3f0e4;border-radius:8px;font-size:12.5px}
+.loc{display:flex;gap:8px;align-items:center}
+.draft{padding:16px;display:flex;flex-direction:column;gap:12px}
+.draft .ai{display:flex;gap:8px;align-items:center}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.qty{display:inline-flex;align-items:center;gap:6px}.qty button{width:22px;height:22px;border-radius:50%;background:#efeadb;font-weight:800}
+.field{display:flex;flex-direction:column;gap:4px}.field label{font-size:11.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+input,select{font:inherit;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:#fff;width:100%}
+.missing{border-color:var(--warn);background:var(--warn-soft)}
+.empty{padding:40px 20px;text-align:center;color:var(--muted)}
+.empty img{height:120px;margin-bottom:8px}
+/* Pedidos */
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.col h3{margin-bottom:8px;display:flex;justify-content:space-between}
+.col .stack{display:flex;flex-direction:column;gap:10px;min-height:80px;padding:10px;background:#efeadb;border-radius:var(--r)}
+.ord{padding:12px;display:flex;flex-direction:column;gap:8px}
+.ord .row.top2{font-weight:800}
+/* phones */
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start;justify-items:center}
+.phone{width:340px;background:#101a15;border-radius:42px;padding:10px;box-shadow:0 20px 50px rgba(19,51,38,.25)}
+.screen{background:var(--bg);border-radius:33px;overflow:hidden;min-height:640px;display:flex;flex-direction:column;position:relative}
+.notch{height:26px;display:flex;justify-content:center;align-items:center}.notch i{width:90px;height:18px;background:#101a15;border-radius:12px}
+.appbar{background:var(--green);color:#fff;padding:12px 16px;display:flex;align-items:center;gap:10px}
+.appbar img{height:28px;filter:brightness(0) invert(1)}
+.pad{padding:14px;display:flex;flex-direction:column;gap:12px;flex:1}
+.map{height:150px;border-radius:14px;background:#e3ead3;position:relative;overflow:hidden}
+.legend{max-width:360px;display:flex;flex-direction:column;gap:12px;align-self:center}
+.steps{display:flex;align-items:center;gap:0;margin:10px 4px}
+.steps .s{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;position:relative;font-size:10.5px;font-weight:700;color:var(--muted);text-align:center}
+.steps .dot{width:22px;height:22px;border-radius:50%;background:#e1dccb;display:grid;place-items:center;color:#fff;font-size:12px;z-index:1}
+.steps .s.done .dot{background:var(--lime);color:var(--green)}.steps .s.cur .dot{background:var(--green);color:var(--lime);box-shadow:0 0 0 5px var(--lime-soft)}
+.steps .s.done,.steps .s.cur{color:var(--green)}
+.steps .s:not(:last-child)::after{content:"";position:absolute;top:10px;left:50%;width:100%;height:3px;background:#e1dccb}
+.steps .s.done:not(:last-child)::after{background:var(--lime)}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.note{font-size:12px;color:var(--muted);padding:10px 12px;border:1px dashed var(--line);border-radius:12px;background:#fff}
+@media(max-width:1100px){.inbox{grid-template-columns:1fr}.panel{grid-template-columns:1fr}.side{position:static;flex-direction:row;flex-wrap:wrap}.side img{display:none}.cols{grid-template-columns:1fr 1fr}.stage{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top">
+  <img class="logo" src="assets/wordmark.png" alt="Llevi">
+  <div class="tabs" id="tabs">
+    <button data-v="panel" class="on">Panel del comercio</button>
+    <button data-v="driver">App del repartidor</button>
+    <button data-v="track">Seguimiento del cliente</button>
+  </div>
+  <span class="proto">Prototipo visual · datos de ejemplo · sin backend</span>
+</div>
+<main>
+  <section class="view on" id="v-panel"></section>
+  <section class="view" id="v-driver"></section>
+  <section class="view" id="v-track"></section>
+</main>
+
+<script>
+/* ---------- Datos de ejemplo (ficticios) ---------- */
+/* Estados = PROPUESTA INICIAL de docs/02-user-flows.md, no definitivos. */
+const MENU = {pizza:{n:'Pizza muzzarella',p:420},fain:{n:'Fainá',p:90},milan:{n:'Milanesa al plato',p:380},cola:{n:'Refresco 1.5 L',p:130}};
+const DRIVERS = ['Joaquín','Valentina'];
+const S = {
+  tab:'panel', side:'inbox', sel:'c1', orderSel:null, driver:'Joaquín',
+  convs:[
+    {id:'c1',name:'Camila R.',time:'20:41',msgs:[
+      {from:'c',t:'Buenas! quiero hacer un pedido',h:'20:38'},
+      {from:'c',audio:'0:14',tr:'"Dos pizzas de muzzarella, una fainá y un refresco grande, para llevar a casa."',h:'20:39'},
+      {from:'c',loc:'Ubicación compartida · Zona centro',h:'20:40'},
+      {from:'c',t:'Pago en efectivo, gracias',h:'20:41'}],
+     draft:{items:{pizza:2,fain:1,cola:1},addr:'Zona centro (ubicación recibida)',pay:'Efectivo',note:'',state:'review'}},
+    {id:'c2',name:'Martín P.',time:'20:30',msgs:[
+      {from:'c',t:'Hola, una milanesa al plato y un refresco',h:'20:29'},
+      {from:'c',t:'Pasame el precio nomás',h:'20:30'}],
+     draft:{items:{milan:1,cola:1},addr:'',pay:'',note:'',state:'review'}},
+    {id:'c3',name:'Lucía F.',time:'19:58',msgs:[{from:'c',t:'Una fainá por favor, para retirar',h:'19:55'},{from:'me',t:'¡Listo Lucía! Tu pedido está confirmado 🙌',h:'19:58'}],
+     draft:{items:{fain:1},addr:'Retira en local',pay:'Efectivo',note:'',state:'done',orderId:'#1041'}}],
+  orders:[{id:'#1041',cust:'Lucía',items:{fain:1},total:90,ped:'en_preparacion',ent:'sin_asignar',driver:null,mode:'retiro'}],
+  seq:1042
+};
+const total=it=>Object.entries(it).reduce((a,[k,q])=>a+MENU[k].p*q,0);
+const PED=['confirmado','en_preparacion','listo','completado'];
+const label={confirmado:'Confirmado',en_preparacion:'En preparación',listo:'Listo',completado:'Completado',sin_asignar:'Sin asignar',asignada:'Asignada',retirada:'Retirada',en_camino:'En camino',entregada:'Entregada'};
+const $=s=>document.querySelector(s);
+const el=(id)=>document.getElementById(id);
+
+/* ---------- Navegación ---------- */
+el('tabs').onclick=e=>{const v=e.target.dataset.v;if(!v)return;S.tab=v;document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));render()};
+
+/* ---------- Panel ---------- */
+function bars(){return '<span class="bars">'+[6,12,9,16,8,14,6,11,15,7].map(h=>`<i style="height:${h}px"></i>`).join('')+'</span>'}
+function viewPanel(){
+  const pending=S.convs.filter(c=>c.draft.state==='review').length;
+  const side=`<aside class="card side"><img src="assets/app-icon.png" alt=""><button class="${S.side==='inbox'?'on':''}" data-side="inbox">Conversaciones <span class="count">${pending}</span></button><button class="${S.side==='orders'?'on':''}" data-side="orders">Pedidos <span class="count">${S.orders.length}</span></button><button disabled style="opacity:.45">Repartidores</button><button disabled style="opacity:.45">Productos</button><div class="note" style="margin-top:8px">Pantallas grises: aún no incluidas en el prototipo.</div></aside>`;
+  return `<div class="panel">${side}<div>${S.side==='inbox'?viewInbox():viewOrders()}</div></div>`;
+}
+function viewInbox(){
+  const c=S.convs.find(x=>x.id===S.sel);
+  const list=S.convs.map(x=>{const last=x.msgs[x.msgs.length-1];return `<button class="conv ${x.id===S.sel?'on':''}" data-conv="${x.id}"><div class="avatar">${x.name[0]}</div><div style="flex:1"><div class="t"><span>${x.name}</span><span class="small muted">${x.time}</span></div><div class="p">${last.t||(last.audio?'🎤 Audio':'📍 Ubicación')}</div><div style="margin-top:4px">${x.draft.state==='review'?'<span class="chip warn">Borrador por revisar</span>':'<span class="chip">Confirmado '+x.draft.orderId+'</span>'}</div></div></button>`}).join('');
+  const msgs=c.msgs.map(m=>`<div class="msg ${m.from==='me'?'me':''}">${m.audio?`<div class="audio">▶ ${bars()} <span class="small">${m.audio}</span></div><div class="transcript"><b class="small">Transcripción (IA)</b><br>${m.tr}</div>`:m.loc?`<div class="loc">📍 <div><b>${m.loc}</b><div class="small muted">Vista previa del mapa</div></div></div>`:m.t}<div class="meta">${m.h}</div></div>`).join('');
+  return `<div class="inbox"><div class="card list"><div style="padding:14px"><h2>Conversaciones</h2><div class="small muted">WhatsApp · Local Centro</div></div>${list}</div>
+  <div class="card chat"><header><div class="row" style="gap:10px"><div class="avatar">${c.name[0]}</div><div><b>${c.name}</b><div class="small muted">WhatsApp</div></div></div><span class="chip gray">Canal: WhatsApp</span></header><div class="msgs">${msgs}</div></div>
+  ${viewDraft(c)}</div>`;
+}
+function viewDraft(c){
+  const d=c.draft;
+  if(d.state==='done')return `<div class="card draft"><div class="empty"><img src="assets/thumbs.png" alt=""><h3>Pedido ${d.orderId} confirmado</h3><div class="small">Seguilo en la pestaña Pedidos.</div></div></div>`;
+  const rows=Object.entries(d.items).map(([k,q])=>`<div class="row"><span>${MENU[k].n}</span><span class="qty"><button data-q="${k}" data-d="-1">−</button><b>${q}</b><button data-q="${k}" data-d="1">+</button></span><b>$${MENU[k].p*q}</b></div>`).join('');
+  const miss=[];if(!d.addr)miss.push('dirección');if(!d.pay)miss.push('forma de pago');
+  return `<div class="card draft"><div class="ai"><img src="assets/phone-look.png" style="height:54px" alt=""><div><h3>Borrador del pedido</h3><span class="chip">✨ Armado por IA · requiere tu revisión</span></div></div>
+  ${rows}<div class="row" style="border-top:1px solid var(--line);padding-top:8px"><b>Total</b><b style="font-size:17px">$${total(d.items)}</b></div>
+  <div class="field"><label>Dirección / ubicación</label><input class="${d.addr?'':'missing'}" id="f-addr" value="${d.addr}" placeholder="Falta la dirección"></div>
+  <div class="field"><label>Forma de pago</label><select id="f-pay" class="${d.pay?'':'missing'}"><option value="">Seleccionar…</option>${['Efectivo','Transferencia','Tarjeta'].map(p=>`<option ${d.pay===p?'selected':''}>${p}</option>`).join('')}</select></div>
+  ${miss.length?`<div class="chip warn" style="align-self:flex-start">⚠ Faltan datos: ${miss.join(' y ')}</div>`:''}
+  <button class="btn lime" id="confirm" ${miss.length?'disabled':''}>Confirmar pedido</button>
+  <div class="small muted">Un pedido no se confirma con datos esenciales faltantes.</div></div>`;
+}
+function viewOrders(){
+  const col=(st)=>{const os=S.orders.filter(o=>o.ped===st);return `<div class="col"><h3>${label[st]} <span class="chip gray">${os.length}</span></h3><div class="stack">${os.map(ordCard).join('')||'<div class="small muted" style="padding:8px">—</div>'}</div></div>`};
+  return `<div class="row" style="margin-bottom:12px"><h2>Pedidos</h2><span class="note" style="padding:6px 10px">Estados de pedido y entrega: propuesta inicial, separados entre sí.</span></div><div class="cols">${PED.map(col).join('')}</div>`;
+}
+function ordCard(o){
+  const next={confirmado:'Pasar a preparación',en_preparacion:'Marcar listo',listo:null}[o.ped];
+  const assign=o.mode==='envio'&&o.ped!=='completado'&&(o.ent==='sin_asignar')?`<div class="seg"><select data-assign="${o.id}" style="width:auto"><option value="">Asignar repartidor…</option>${DRIVERS.map(d=>`<option>${d}</option>`).join('')}</select></div>`:'';
+  return `<div class="card ord"><div class="row top2"><span>${o.id} · ${o.cust}</span><b>$${o.total}</b></div><div class="small muted">${Object.entries(o.items).map(([k,q])=>q+'× '+MENU[k].n).join(', ')}</div>
+  <div class="seg"><span class="chip dark">Pedido: ${label[o.ped]}</span>${o.mode==='envio'?`<span class="chip ${o.ent==='sin_asignar'?'warn':''}">Entrega: ${label[o.ent]}${o.driver?' · '+o.driver:''}</span>`:'<span class="chip gray">Retira en local</span>'}</div>
+  ${assign}${next?`<button class="btn sm" data-adv="${o.id}">${next}</button>`:''}
+  ${o.ped==='listo'&&o.mode==='retiro'?`<button class="btn sm lime" data-adv="${o.id}">Entregado al cliente</button>`:''}</div>`;
+}
+
+/* ---------- App repartidor ---------- */
+function viewDriver(){
+  const mine=S.orders.filter(o=>o.driver===S.driver&&o.ent!=='entregada');
+  const o=mine[0];
+  let body;
+  if(!o){body=`<div class="empty"><img src="assets/peek.png" alt=""><h3>Sin entregas asignadas</h3><div class="small">Cuando el comercio te asigne un pedido, aparece acá.</div></div>`}
+  else{
+    const act={asignada:['Retirar pedido',o.ped==='listo'],retirada:['Salir a entregar',true],en_camino:['Marcar entregado',true]}[o.ent];
+    body=`<div class="card" style="padding:14px;display:flex;flex-direction:column;gap:10px"><div class="row"><h3>Pedido ${o.id}</h3><span class="chip dark">${label[o.ent]}</span></div>
+    <div class="map">${mapSvg(o.ent)}</div>
+    <div class="row"><div><b>Retirar en:</b> Pizzería Don Gato</div></div><div class="row"><div><b>Entregar a:</b> ${o.cust} · Zona centro</div></div>
+    <div class="small muted">Cobrar en efectivo: <b>$${o.total}</b></div>
+    ${o.ent==='asignada'&&o.ped!=='listo'?'<div class="chip warn">⏳ El pedido aún no está listo</div>':''}
+    <button class="btn lime" data-drv="${o.id}" ${act[1]?'':'disabled'}>${act[0]}</button>
+    <div class="small muted">📡 GPS activo mientras dure la entrega (se detiene al finalizar).</div></div>`;
+  }
+  return `<div class="stage"><div class="phone"><div class="notch"><i></i></div><div class="screen" style="min-height:600px"><div class="appbar"><img src="assets/wordmark.png" alt=""><span style="margin-left:auto;font-weight:700">Hola, ${S.driver} 👋</span></div><div class="pad">${body}</div></div></div>
+  <div class="legend"><img src="assets/scooter.png" style="width:260px" alt=""><h2>App del repartidor</h2><p class="muted">Muestra solo lo que necesita: qué retirar, dónde entregar y el siguiente paso. Cada paso actualiza el seguimiento del cliente.</p>
+  <div class="field"><label>Ver como</label><select id="drv">${DRIVERS.map(d=>`<option ${d===S.driver?'selected':''}>${d}</option>`).join('')}</select></div>
+  <div class="note">Probá: en <b>Conversaciones</b> confirmá el pedido de Camila → en <b>Pedidos</b> pasalo a preparación, marcalo listo y asignale repartidor → volvé acá y avanzá los pasos.</div></div></div>`;
+}
+function mapSvg(ent){
+  const pos={asignada:[40,110],retirada:[40,110],en_camino:[150,70],entregada:[270,30]}[ent]||[40,110];
+  return `<svg viewBox="0 0 300 150" width="100%" height="100%"><rect width="300" height="150" fill="#e3ead3"/><path d="M0 90 H300 M120 0 V150 M210 0 V150 M0 40 H300" stroke="#fff" stroke-width="7"/><path d="M40 110 L120 110 L120 70 L210 70 L210 30 L270 30" fill="none" stroke="#133326" stroke-width="3" stroke-dasharray="5 5"/><circle cx="40" cy="110" r="7" fill="#5a8763"/><text x="270" y="22" font-size="16" text-anchor="middle">🏠</text><circle cx="${pos[0]}" cy="${pos[1]}" r="9" fill="#aad422" stroke="#133326" stroke-width="3"/></svg>`;
+}
+
+/* ---------- Seguimiento del cliente ---------- */
+function stage(o){
+  if(o.ent==='entregada'||o.ped==='completado')return 4;
+  if(o.ent==='en_camino')return 3; if(o.ped==='listo')return 2; if(o.ped==='en_preparacion')return 1; return 0;
+}
+function viewTrack(){
+  const opts=S.orders.map(o=>`<option value="${o.id}" ${S.orderSel===o.id?'selected':''}>${o.id} · ${o.cust}</option>`).join('');
+  const o=S.orders.find(x=>x.id===S.orderSel)||S.orders[S.orders.length-1];
+  let inner;
+  if(!o){inner=`<div class="empty"><img src="assets/peek.png" alt=""><h3>Sin pedidos todavía</h3></div>`}
+  else{
+    const st=stage(o),names=['Recibido','Preparando','Listo','En camino','Entregado'];
+    const msg=['Recibimos tu pedido','Lo están preparando','Tu pedido está listo','Tu pedido va en camino','¡Entregado! Buen provecho'][st];
+    const steps=names.map((n,i)=>`<div class="s ${i<st?'done':i===st?'cur':''}"><div class="dot">${i<st?'✓':''}</div>${n}</div>`).join('');
+    inner=`<div class="pad"><div style="text-align:center"><img src="assets/${st>=3&&st<4?'scooter':st===4?'box-hug':'phone-hold'}.png" style="height:150px" alt=""><h2 style="margin-top:6px">${msg}</h2><div class="small muted">Pizzería Don Gato · Pedido ${o.id}</div></div>
+    <div class="card" style="padding:10px 6px">${'<div class="steps">'+steps+'</div>'}</div>
+    ${o.mode==='envio'&&st>=3&&st<4?`<div class="card" style="padding:10px"><div class="map">${mapSvg('en_camino')}</div><div class="row" style="margin-top:8px"><b>Llega en ~12 min</b><span class="chip">${o.driver}</span></div></div>`:''}
+    <div class="card" style="padding:12px"><h3>Tu pedido</h3>${Object.entries(o.items).map(([k,q])=>`<div class="row small"><span>${q}× ${MENU[k].n}</span><span>$${MENU[k].p*q}</span></div>`).join('')}<div class="row" style="border-top:1px solid var(--line);margin-top:6px;padding-top:6px"><b>Total</b><b>$${o.total}</b></div></div>
+    <div class="small muted" style="text-align:center">🔒 Este enlace solo muestra tu pedido.</div></div>`;
+  }
+  return `<div class="stage"><div class="phone"><div class="notch"><i></i></div><div class="screen" style="min-height:600px"><div class="appbar"><img src="assets/wordmark.png" alt=""><span style="margin-left:auto" class="small">llevi.app/s/k7Qp…</span></div>${inner}</div></div>
+  <div class="legend"><img src="assets/hero.png" style="width:220px" alt=""><h2>Seguimiento del cliente</h2><p class="muted">Una página web con enlace único, sin instalar nada. Se actualiza sola con los estados del pedido y de la entrega.</p>
+  <div class="field"><label>Ver pedido</label><select id="trk">${opts||'<option>—</option>'}</select></div></div></div>`;
+}
+
+/* ---------- Render + eventos ---------- */
+function render(){
+  const f={panel:viewPanel,driver:viewDriver,track:viewTrack}[S.tab];
+  el('v-'+S.tab).innerHTML=f();
+}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-side],[data-conv],[data-q],#confirm,[data-adv],[data-drv]');if(!t)return;
+  const c=S.convs.find(x=>x.id===S.sel);
+  if(t.dataset.side)S.side=t.dataset.side;
+  else if(t.dataset.conv)S.sel=t.dataset.conv;
+  else if(t.dataset.q){const d=c.draft;d.items[t.dataset.q]=Math.max(0,d.items[t.dataset.q]+ +t.dataset.d);if(!d.items[t.dataset.q])delete d.items[t.dataset.q]}
+  else if(t.id==='confirm'){const d=c.draft,id='#'+S.seq++;S.orders.push({id,cust:c.name.split(' ')[0],items:{...d.items},total:total(d.items),ped:'confirmado',ent:'sin_asignar',driver:null,mode:'envio'});d.state='done';d.orderId=id;S.orderSel=id;c.msgs.push({from:'me',t:`¡Listo ${c.name.split(' ')[0]}! Pedido ${id} confirmado 🙌`,h:'20:45'});c.time='20:45'}
+  else if(t.dataset.adv){const o=S.orders.find(x=>x.id===t.dataset.adv);if(o.ped==='listo'&&o.mode==='retiro')o.ped='completado';else o.ped=PED[PED.indexOf(o.ped)+1]}
+  else if(t.dataset.drv){const o=S.orders.find(x=>x.id===t.dataset.drv);const n={asignada:'retirada',retirada:'en_camino',en_camino:'entregada'};o.ent=n[o.ent];if(o.ent==='entregada')o.ped='completado'}
+  render();
+});
+document.addEventListener('change',e=>{
+  const t=e.target,c=S.convs.find(x=>x.id===S.sel);
+  if(t.id==='f-addr'){c.draft.addr=t.value;render()}
+  else if(t.id==='f-pay'){c.draft.pay=t.value;render()}
+  else if(t.id==='drv'){S.driver=t.value;render()}
+  else if(t.id==='trk'){S.orderSel=t.value;render()}
+  else if(t.dataset.assign&&t.value){const o=S.orders.find(x=>x.id===t.dataset.assign);o.driver=t.value;o.ent='asignada';render()}
+});
+render();
+</script>
+</body>
+</html>
