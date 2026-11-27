@@ -1,0 +1,92 @@
+/* Llevi — tokens visuales v0.2
+ * Referencia de diseño (no es código de aplicación). Detalle y justificación en visual-tokens.md.
+ * Marca = provisional (D-11b). Todo lo demás = PROPOSED.
+ */
+:root {
+  /* Marca (hoja de branding v1) */
+  --llevi-green: #133326;
+  --llevi-lime: #aad422;
+  --llevi-cream: #fee8cb;
+  --llevi-sage: #5a8763;
+
+  /* Neutros (PROPOSED) */
+  --llevi-bg: #f7f4ec;
+  --llevi-surface: #ffffff;
+  --llevi-surface-sunken: #eee9db;
+  --llevi-border-subtle: #e7e1d2;
+  --llevi-border-control: #76857a;
+  --llevi-text: #133326;
+  --llevi-text-muted: #4f5d54;
+  --llevi-on-green: #ffffff;
+
+  /* Semánticos (PROPOSED): bg suave / fg texto / solid relleno o borde */
+  --llevi-success-bg: #e6f3bc;
+  --llevi-success-fg: #1f5a33;
+  --llevi-success-solid: #aad422;
+  --llevi-progress-bg: #e4ede5;
+  --llevi-progress-fg: #3e6b4a;
+  --llevi-progress-solid: #5a8763;
+  --llevi-warning-bg: #fdf0d6;
+  --llevi-warning-fg: #7a4e08;
+  --llevi-warning-solid: #b8710f;
+  --llevi-danger-bg: #fbe3dd;
+  --llevi-danger-fg: #a63f29;
+  --llevi-danger-solid: #a63f29;
+  --llevi-neutral-bg: #eee9db;
+  --llevi-neutral-fg: #4f5d54;
+  --llevi-neutral-solid: #76857a;
+
+  /* Espaciado (base 4 px) */
+  --llevi-space-0: 0;
+  --llevi-space-1: 4px;
+  --llevi-space-2: 8px;
+  --llevi-space-3: 12px;
+  --llevi-space-4: 16px;
+  --llevi-space-5: 20px;
+  --llevi-space-6: 24px;
+  --llevi-space-8: 32px;
+  --llevi-space-10: 40px;
+  --llevi-space-12: 48px;
+  --llevi-space-16: 64px;
+
+  /* Radios y sombras */
+  --llevi-radius-sm: 8px;
+  --llevi-radius-md: 12px;
+  --llevi-radius-lg: 16px;
+  --llevi-radius-xl: 24px;
+  --llevi-radius-pill: 999px;
+  --llevi-shadow-1: 0 1px 2px rgba(19, 51, 38, 0.06), 0 6px 20px rgba(19, 51, 38, 0.06);
+  --llevi-shadow-2: 0 8px 28px rgba(19, 51, 38, 0.18);
+
+  /* Tipografía */
+  --llevi-font: "Plus Jakarta Sans", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --llevi-fs-caption: 12px;
+  --llevi-fs-body-sm: 14px;
+  --llevi-fs-body: 16px;
+  --llevi-fs-title-sm: 16px;
+  --llevi-fs-title: 20px;
+  --llevi-fs-action: 18px;
+  --llevi-fs-display: 28px;
+
+  /* Táctil y movimiento */
+  --llevi-target-min: 44px;
+  --llevi-target-driver: 48px;
+  --llevi-target-driver-primary: 56px;
+  --llevi-motion-fast: 100ms;
+  --llevi-motion-base: 200ms;
+  --llevi-motion-slow: 300ms;
+
+  /* Breakpoints (referencia; CSS no admite var() en media queries) */
+  --llevi-bp-sm: 480px;
+  --llevi-bp-md: 768px;
+  --llevi-bp-lg: 1024px;
+  --llevi-bp-xl: 1280px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --llevi-motion-fast: 0ms;
+    --llevi-motion-base: 0ms;
+    --llevi-motion-slow: 0ms;
+  }
+}

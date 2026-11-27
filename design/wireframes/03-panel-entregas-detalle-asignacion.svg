@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1190" width="1440" height="1190" font-family="'Plus Jakarta Sans', Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">Wireframe 03 · Entregas y detalle de pedido con asignación (P-07 / P-06)</title><desc id="d">Vista de Entregas agrupada en sin asignar, en curso y con problemas, y a la derecha el detalle de un pedido con línea de tiempo, selector de repartidor, última ubicación aproximada y cancelación con motivo obligatorio.</desc><rect width="1440" height="1190" fill="#E9E6DC"/><rect x="0" y="0" width="1440" height="44" rx="0" fill="#133326"/>
+<text x="20" y="28" font-size="16" font-weight="800" fill="#FFFFFF">Wireframe 03 · Entregas y detalle de pedido con asignación (P-07 / P-06)</text>
+<text x="1420" y="28" font-size="12" font-weight="500" fill="#FEE8CB" text-anchor="end">Baja fidelidad · datos de ejemplo · propuesta (PROPOSED) · no es diseño final</text>
+<rect x="0" y="44" width="1440" height="52" rx="0" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<rect x="16" y="54" width="84" height="32" rx="8" fill="#133326"/>
+<text x="58" y="75" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">Llevi</text>
+<text x="112" y="75" font-size="13" font-weight="700" fill="#133326">Pizzería Don Gato</text>
+<rect x="300" y="60" width="142.83999999999997" height="20" rx="10.0" fill="#E6F3BC" stroke="#1F5A33" stroke-width="1"/>
+<text x="308" y="73.96" font-size="11" font-weight="700" fill="#1F5A33">●</text>
+<text x="320" y="73.96" font-size="11" font-weight="700" fill="#1F5A33">WhatsApp conectado</text>
+<rect x="880" y="54" width="300" height="32" rx="16" fill="#FAF8F2" stroke="#76857A" stroke-width="1"/>
+<text x="900" y="75" font-size="12" font-weight="500" fill="#4F5D54">Buscar cliente, teléfono o n.º de pedido  ( / )</text>
+<rect x="1200" y="54" width="36" height="32" rx="16" fill="#EEE9DB"/>
+<text x="1218" y="75" font-size="14" font-weight="700" fill="#4F5D54" text-anchor="middle">♪</text>
+<rect x="1250" y="54" width="170" height="32" rx="16" fill="#EEE9DB"/>
+<circle cx="1270" cy="70" r="10" fill="#5A8763"/>
+<text x="1286" y="75" font-size="12" font-weight="700" fill="#133326">Ana (owner)</text>
+<rect x="0" y="96" width="200" height="948" rx="0" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="26" y="134" font-size="14" font-weight="600" fill="#4F5D54">Bandeja</text>
+<rect x="150" y="119" width="22.38" height="20" rx="10.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="158" y="132.96" font-size="11" font-weight="700" fill="#7A4E08">2</text>
+<text x="26" y="180" font-size="14" font-weight="600" fill="#4F5D54">Pedidos</text>
+<rect x="10" y="202" width="180" height="38" rx="10" fill="#E6F3BC"/>
+<text x="26" y="226" font-size="14" font-weight="700" fill="#133326">Entregas</text>
+<rect x="150" y="211" width="22.38" height="20" rx="10.0" fill="#FBE3DD" stroke="#A63F29" stroke-width="1"/>
+<text x="158" y="224.96" font-size="11" font-weight="700" fill="#A63F29">2</text>
+<text x="26" y="272" font-size="14" font-weight="600" fill="#4F5D54">Repartidores</text>
+<text x="26" y="318" font-size="14" font-weight="600" fill="#4F5D54">Configuración</text>
+<text x="224" y="138" font-size="22" font-weight="800" fill="#133326">Entregas</text>
+<text x="224" y="162" font-size="12.5" font-weight="500" fill="#4F5D54">Foco en lo que necesita una decisión</text>
+<rect x="216" y="180" width="600" height="180" rx="12" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="232" y="208" font-size="14" font-weight="800" fill="#133326">Con problemas</text>
+<rect x="347.56" y="193" width="22.38" height="20" rx="10.0" fill="#FBE3DD" stroke="#A63F29" stroke-width="1"/>
+<text x="355.56" y="206.96" font-size="11" font-weight="700" fill="#A63F29">2</text>
+<line x1="228" y1="224" x2="804" y2="224" stroke="#E7E1D2" stroke-width="1"/>
+<text x="232" y="250" font-size="13" font-weight="800" fill="#133326">#1039 · Sofía L.</text>
+<text x="232" y="270" font-size="11.5" font-weight="500" fill="#4F5D54">Sin repartidor hace 6 min</text>
+<rect x="466" y="238" width="107.16999999999999" height="20" rx="10.0" fill="#E6F3BC" stroke="#1F5A33" stroke-width="1"/>
+<text x="474" y="251.78" font-size="10.5" font-weight="700" fill="#1F5A33">▣</text>
+<text x="486" y="251.78" font-size="10.5" font-weight="700" fill="#1F5A33">Pedido: Listo</text>
+<rect x="466" y="262" width="149.8" height="20" rx="10.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="474" y="275.78" font-size="10.5" font-weight="700" fill="#7A4E08">+</text>
+<text x="486" y="275.78" font-size="10.5" font-weight="700" fill="#7A4E08">Entrega: Sin asignar</text>
+<rect x="688" y="240" width="112" height="32" rx="8" fill="#AAD422" stroke="#AAD422" stroke-width="1"/>
+<text x="744.0" y="260.32" font-size="12" font-weight="700" fill="#133326" text-anchor="middle">Asignar</text>
+<line x1="228" y1="288" x2="804" y2="288" stroke="#E7E1D2" stroke-width="1"/>
+<text x="232" y="314" font-size="13" font-weight="800" fill="#133326">#1036 · Pablo T.</text>
+<text x="232" y="334" font-size="11.5" font-weight="500" fill="#4F5D54">Motivo: cliente no responde · Valentina</text>
+<rect x="466" y="302" width="107.16999999999999" height="20" rx="10.0" fill="#E6F3BC" stroke="#1F5A33" stroke-width="1"/>
+<text x="474" y="315.78" font-size="10.5" font-weight="700" fill="#1F5A33">▣</text>
+<text x="486" y="315.78" font-size="10.5" font-weight="700" fill="#1F5A33">Pedido: Listo</text>
+<rect x="466" y="326" width="155.89" height="20" rx="10.0" fill="#FBE3DD" stroke="#A63F29" stroke-width="1"/>
+<text x="474" y="339.78" font-size="10.5" font-weight="700" fill="#A63F29">!</text>
+<text x="486" y="339.78" font-size="10.5" font-weight="700" fill="#A63F29">Entrega: No entregada</text>
+<rect x="688" y="304" width="112" height="32" rx="8" fill="#133326" stroke="#133326" stroke-width="1"/>
+<text x="744.0" y="324.32" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Resolver</text>
+<rect x="216" y="378" width="600" height="116" rx="12" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="232" y="406" font-size="14" font-weight="800" fill="#133326">Sin asignar</text>
+<rect x="331.32" y="391" width="22.38" height="20" rx="10.0" fill="#EEE9DB" stroke="#76857A" stroke-width="1"/>
+<text x="339.32" y="404.96" font-size="11" font-weight="700" fill="#4F5D54">1</text>
+<line x1="228" y1="422" x2="804" y2="422" stroke="#E7E1D2" stroke-width="1"/>
+<text x="232" y="448" font-size="13" font-weight="800" fill="#133326">#1043 · Valentina G.</text>
+<text x="232" y="468" font-size="11.5" font-weight="500" fill="#4F5D54">Se puede asignar antes de que esté listo</text>
+<rect x="466" y="436" width="137.62" height="20" rx="10.0" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1"/>
+<text x="474" y="449.78" font-size="10.5" font-weight="700" fill="#3E6B4A">✓</text>
+<text x="486" y="449.78" font-size="10.5" font-weight="700" fill="#3E6B4A">Pedido: Confirmado</text>
+<rect x="466" y="460" width="149.8" height="20" rx="10.0" fill="#EEE9DB" stroke="#76857A" stroke-width="1"/>
+<text x="474" y="473.78" font-size="10.5" font-weight="700" fill="#4F5D54">+</text>
+<text x="486" y="473.78" font-size="10.5" font-weight="700" fill="#4F5D54">Entrega: Sin asignar</text>
+<rect x="688" y="438" width="112" height="32" rx="8" fill="#AAD422" stroke="#AAD422" stroke-width="1"/>
+<text x="744.0" y="458.32" font-size="12" font-weight="700" fill="#133326" text-anchor="middle">Asignar</text>
+<rect x="216" y="512" width="600" height="244" rx="12" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="232" y="540" font-size="14" font-weight="800" fill="#133326">En curso</text>
+<rect x="306.96" y="525" width="22.38" height="20" rx="10.0" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1"/>
+<text x="314.96" y="538.96" font-size="11" font-weight="700" fill="#3E6B4A">3</text>
+<line x1="228" y1="556" x2="804" y2="556" stroke="#E7E1D2" stroke-width="1"/>
+<text x="232" y="582" font-size="13" font-weight="800" fill="#133326">#1042 · Camila R.</text>
+<text x="232" y="602" font-size="11.5" font-weight="500" fill="#4F5D54">GPS activo · hace 20 s</text>
+<rect x="466" y="570" width="161.98" height="20" rx="10.0" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1"/>
+<text x="474" y="583.78" font-size="10.5" font-weight="700" fill="#3E6B4A">◷</text>
+<text x="486" y="583.78" font-size="10.5" font-weight="700" fill="#3E6B4A">Pedido: En preparación</text>
+<rect x="466" y="594" width="137.62" height="20" rx="10.0" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1"/>
+<text x="474" y="607.78" font-size="10.5" font-weight="700" fill="#3E6B4A">✓</text>
+<text x="486" y="607.78" font-size="10.5" font-weight="700" fill="#3E6B4A">Aceptada · Joaquín</text>
+<rect x="688" y="572" width="112" height="32" rx="8" fill="none" stroke="#76857A" stroke-width="1"/>
+<text x="744.0" y="592.32" font-size="12" font-weight="700" fill="#133326" text-anchor="middle">Ver</text>
+<line x1="228" y1="620" x2="804" y2="620" stroke="#E7E1D2" stroke-width="1"/>
+<text x="232" y="646" font-size="13" font-weight="800" fill="#133326">#1040 · Mateo B.</text>
+<text x="232" y="666" font-size="11.5" font-weight="500" fill="#4F5D54">GPS activo · hace 8 s</text>
+<rect x="466" y="634" width="107.16999999999999" height="20" rx="10.0" fill="#E6F3BC" stroke="#1F5A33" stroke-width="1"/>
+<text x="474" y="647.78" font-size="10.5" font-weight="700" fill="#1F5A33">▣</text>
+<text x="486" y="647.78" font-size="10.5" font-weight="700" fill="#1F5A33">Pedido: Listo</text>
+<rect x="466" y="658" width="155.89" height="20" rx="10.0" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1"/>
+<text x="474" y="671.78" font-size="10.5" font-weight="700" fill="#3E6B4A">➤</text>
+<text x="486" y="671.78" font-size="10.5" font-weight="700" fill="#3E6B4A">En camino · Valentina</text>
+<rect x="688" y="636" width="112" height="32" rx="8" fill="none" stroke="#76857A" stroke-width="1"/>
+<text x="744.0" y="656.32" font-size="12" font-weight="700" fill="#133326" text-anchor="middle">Ver</text>
+<line x1="228" y1="684" x2="804" y2="684" stroke="#E7E1D2" stroke-width="1"/>
+<text x="232" y="710" font-size="13" font-weight="800" fill="#133326">#1038 · Nora C.</text>
+<text x="232" y="730" font-size="11.5" font-weight="500" fill="#4F5D54">Vence en 2:10 (modo oferta)</text>
+<rect x="466" y="698" width="137.62" height="20" rx="10.0" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1"/>
+<text x="474" y="711.78" font-size="10.5" font-weight="700" fill="#3E6B4A">✓</text>
+<text x="486" y="711.78" font-size="10.5" font-weight="700" fill="#3E6B4A">Pedido: Confirmado</text>
+<rect x="466" y="722" width="125.44" height="20" rx="10.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="474" y="735.78" font-size="10.5" font-weight="700" fill="#7A4E08">🔔</text>
+<text x="486" y="735.78" font-size="10.5" font-weight="700" fill="#7A4E08">Ofrecida · Rocío</text>
+<rect x="688" y="700" width="112" height="32" rx="8" fill="none" stroke="#76857A" stroke-width="1"/>
+<text x="744.0" y="720.32" font-size="12" font-weight="700" fill="#133326" text-anchor="middle">Retirar oferta</text>
+<rect x="216" y="180" width="600" height="180" rx="12" fill="none" stroke="#A63F29" stroke-width="2"/>
+<rect x="216" y="772" width="600" height="160" rx="12" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="232" y="796" font-size="13" font-weight="800" fill="#133326">Repartidores activos</text>
+<rect x="232" y="806" width="568" height="114" rx="10" fill="#E3EAD6" stroke="#E7E1D2" stroke-width="1"/>
+<line x1="238" y1="834.5" x2="794" y2="834.5" stroke="#FFFFFF" stroke-width="5"/>
+<line x1="238" y1="863.0" x2="794" y2="863.0" stroke="#FFFFFF" stroke-width="5"/>
+<line x1="238" y1="891.5" x2="794" y2="891.5" stroke="#FFFFFF" stroke-width="5"/>
+<line x1="345.6" y1="812" x2="345.6" y2="914" stroke="#FFFFFF" stroke-width="5"/>
+<line x1="459.2" y1="812" x2="459.2" y2="914" stroke="#FFFFFF" stroke-width="5"/>
+<line x1="572.8" y1="812" x2="572.8" y2="914" stroke="#FFFFFF" stroke-width="5"/>
+<line x1="686.4" y1="812" x2="686.4" y2="914" stroke="#FFFFFF" stroke-width="5"/>
+<circle cx="584.1600000000001" cy="857.3" r="18" fill="none" stroke="#AAD422" stroke-width="2"/>
+<circle cx="584.1600000000001" cy="857.3" r="8" fill="#AAD422" stroke="#133326" stroke-width="3"/>
+<text x="240" y="912" font-size="10" font-weight="500" fill="#4F5D54">Mapa opcional · si falla: lista con “última ubicación hace X s”</text>
+<rect x="840" y="104" width="584" height="960" rx="16" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<rect x="842" y="106" width="580" height="6" rx="0" fill="none"/>
+<text x="864" y="142" font-size="20" font-weight="800" fill="#133326">#1042 · Camila R.</text>
+<text x="1400" y="142" font-size="16" font-weight="700" fill="#4F5D54" text-anchor="end">✕</text>
+<rect x="864" y="158" width="168.35999999999999" height="20" rx="10.0" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1"/>
+<text x="872" y="171.96" font-size="11" font-weight="700" fill="#3E6B4A">◷</text>
+<text x="884" y="171.96" font-size="11" font-weight="700" fill="#3E6B4A">Pedido: En preparación</text>
+<rect x="1030" y="158" width="200.26" height="20" rx="10.0" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1"/>
+<text x="1038" y="171.96" font-size="11" font-weight="700" fill="#3E6B4A">✓</text>
+<text x="1050" y="171.96" font-size="11" font-weight="700" fill="#3E6B4A">Entrega: Aceptada · Joaquín</text>
+<text x="864" y="204" font-size="13" font-weight="600" fill="#133326">2× pizza muzzarella · 1× fainá · 1× refresco 1,5 L</text>
+<text x="864" y="224" font-size="12" font-weight="500" fill="#4F5D54">Envío · Efectivo · Zona centro (ubicación recibida) · “Sin cebolla”</text>
+<line x1="840" y1="240" x2="1424" y2="240" stroke="#E7E1D2" stroke-width="1"/>
+<text x="864" y="264" font-size="10.5" font-weight="700" fill="#4F5D54" letter-spacing="0.5">LÍNEA DE TIEMPO</text>
+<line x1="873" y1="294" x2="873" y2="316" stroke="#AAD422" stroke-width="3"/>
+<circle cx="873" cy="288" r="7" fill="#AAD422" stroke="#133326" stroke-width="2"/>
+<text x="892" y="293" font-size="12.5" font-weight="700" fill="#133326">Confirmado</text>
+<text x="1140" y="293" font-size="11.5" font-weight="500" fill="#4F5D54">20:45 · Ana</text>
+<line x1="873" y1="322" x2="873" y2="344" stroke="#AAD422" stroke-width="3"/>
+<circle cx="873" cy="316" r="7" fill="#AAD422" stroke="#133326" stroke-width="2"/>
+<text x="892" y="321" font-size="12.5" font-weight="700" fill="#133326">En preparación</text>
+<text x="1140" y="321" font-size="11.5" font-weight="500" fill="#4F5D54">20:47 · Ana</text>
+<line x1="873" y1="350" x2="873" y2="372" stroke="#AAD422" stroke-width="3"/>
+<circle cx="873" cy="344" r="7" fill="#AAD422" stroke="#133326" stroke-width="2"/>
+<text x="892" y="349" font-size="12.5" font-weight="700" fill="#133326">Entrega aceptada</text>
+<text x="1140" y="349" font-size="11.5" font-weight="500" fill="#4F5D54">20:48 · Joaquín</text>
+<line x1="873" y1="378" x2="873" y2="400" stroke="#E7E1D2" stroke-width="3"/>
+<circle cx="873" cy="372" r="7" fill="#FFFFFF" stroke="#76857A" stroke-width="2"/>
+<text x="892" y="377" font-size="12.5" font-weight="500" fill="#4F5D54">Listo</text>
+<text x="1140" y="377" font-size="11.5" font-weight="500" fill="#4F5D54">—</text>
+<circle cx="873" cy="400" r="7" fill="#FFFFFF" stroke="#76857A" stroke-width="2"/>
+<text x="892" y="405" font-size="12.5" font-weight="500" fill="#4F5D54">Retirada / En camino / Entregada</text>
+<text x="1140" y="405" font-size="11.5" font-weight="500" fill="#4F5D54">—</text>
+<line x1="840" y1="440" x2="1424" y2="440" stroke="#E7E1D2" stroke-width="1"/>
+<text x="864" y="466" font-size="10.5" font-weight="700" fill="#4F5D54" letter-spacing="0.5">ENTREGA</text>
+<text x="864" y="490" font-size="13" font-weight="800" fill="#133326">Repartidor</text>
+<rect x="864" y="498" width="300" height="36" rx="8" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<text x="876" y="521" font-size="13" font-weight="600" fill="#133326">Joaquín  ▾</text>
+<rect x="1176" y="498" width="100" height="36" rx="8" fill="none" stroke="#76857A" stroke-width="1"/>
+<text x="1226.0" y="520.5" font-size="12.5" font-weight="700" fill="#133326" text-anchor="middle">Reasignar</text>
+<rect x="864" y="540" width="400" height="140" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1.5"/>
+<circle cx="886" cy="564" r="12" fill="#5A8763"/>
+<text x="886" y="568" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">J</text>
+<text x="908" y="563" font-size="12.5" font-weight="700" fill="#133326">Joaquín</text>
+<rect x="908" y="568" width="120.39999999999999" height="17" rx="8.5" fill="#E6F3BC" stroke="#1F5A33" stroke-width="1"/>
+<text x="916" y="580.1" font-size="10" font-weight="700" fill="#1F5A33">Libre · GPS activo</text>
+<text x="1250" y="568" font-size="11" font-weight="700" fill="#1F5A33" text-anchor="end">✓ asignado</text>
+<circle cx="886" cy="606" r="12" fill="#5A8763"/>
+<text x="886" y="610" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">V</text>
+<text x="908" y="605" font-size="12.5" font-weight="700" fill="#133326">Valentina</text>
+<rect x="908" y="610" width="108.8" height="17" rx="8.5" fill="#EEE9DB" stroke="#76857A" stroke-width="1"/>
+<text x="916" y="622.1" font-size="10" font-weight="700" fill="#4F5D54">En entrega #1040</text>
+<circle cx="886" cy="648" r="12" fill="#5A8763"/>
+<text x="886" y="652" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">M</text>
+<text x="908" y="647" font-size="12.5" font-weight="500" fill="#4F5D54">Mateo</text>
+<rect x="908" y="652" width="85.6" height="17" rx="8.5" fill="#FBE3DD" stroke="#A63F29" stroke-width="1"/>
+<text x="916" y="664.1" font-size="10" font-weight="700" fill="#A63F29">Sin conexión</text>
+<text x="864" y="702" font-size="11" font-weight="500" fill="#4F5D54">Modo de asignación del comercio: directa (OPEN, Q-01). Con oferta, el repartidor acepta o rechaza.</text>
+<text x="864" y="730" font-size="12" font-weight="700" fill="#133326">Ubicación del repartidor (solo mientras la entrega está activa)</text>
+<rect x="864" y="740" width="330" height="100" rx="10" fill="#E3EAD6" stroke="#E7E1D2" stroke-width="1"/>
+<line x1="870" y1="765.0" x2="1188" y2="765.0" stroke="#FFFFFF" stroke-width="5"/>
+<line x1="870" y1="790.0" x2="1188" y2="790.0" stroke="#FFFFFF" stroke-width="5"/>
+<line x1="870" y1="815.0" x2="1188" y2="815.0" stroke="#FFFFFF" stroke-width="5"/>
+<line x1="930.0" y1="746" x2="930.0" y2="834" stroke="#FFFFFF" stroke-width="5"/>
+<line x1="996.0" y1="746" x2="996.0" y2="834" stroke="#FFFFFF" stroke-width="5"/>
+<line x1="1062.0" y1="746" x2="1062.0" y2="834" stroke="#FFFFFF" stroke-width="5"/>
+<line x1="1128.0" y1="746" x2="1128.0" y2="834" stroke="#FFFFFF" stroke-width="5"/>
+<circle cx="1045.5" cy="790.0" r="18" fill="none" stroke="#AAD422" stroke-width="2"/>
+<circle cx="1045.5" cy="790.0" r="8" fill="#AAD422" stroke="#133326" stroke-width="3"/>
+<text x="872" y="832" font-size="10" font-weight="500" fill="#4F5D54">aprox. · hace 20 s</text>
+<text x="1212" y="766" font-size="12" font-weight="600" fill="#133326">Última señal: hace 20 s</text>
+<text x="1212" y="786" font-size="12" font-weight="700" fill="#3E6B4A">Abrir en mapas  ↗</text>
+<text x="1212" y="812" font-size="11" font-weight="500" fill="#4F5D54">Sin mapa: solo texto</text>
+<text x="864" y="866" font-size="10.5" font-weight="700" fill="#4F5D54" letter-spacing="0.5">ENLACE DE SEGUIMIENTO</text>
+<rect x="864" y="874" width="360" height="34" rx="8" fill="#FAF8F2" stroke="#76857A" stroke-width="1"/>
+<text x="876" y="896" font-size="12" font-weight="500" fill="#4F5D54">llevi.app/s/k7Qp…  (token no adivinable)</text>
+<rect x="1234" y="874" width="70" height="34" rx="8" fill="none" stroke="#76857A" stroke-width="1"/>
+<text x="1269.0" y="895.32" font-size="12" font-weight="700" fill="#133326" text-anchor="middle">Copiar</text>
+<rect x="1310" y="874" width="92" height="34" rx="8" fill="none" stroke="#76857A" stroke-width="1"/>
+<text x="1356.0" y="895.32" font-size="12" font-weight="700" fill="#133326" text-anchor="middle">WhatsApp</text>
+<line x1="840" y1="998" x2="1424" y2="998" stroke="#E7E1D2" stroke-width="1"/>
+<rect x="864" y="1006" width="170" height="38" rx="10" fill="#133326" stroke="#133326" stroke-width="1"/>
+<text x="949.0" y="1029.68" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Marcar listo</text>
+<rect x="1044" y="1006" width="150" height="38" rx="10" fill="none" stroke="#76857A" stroke-width="1"/>
+<text x="1119.0" y="1029.5" font-size="12.5" font-weight="700" fill="#133326" text-anchor="middle">↶ Deshacer paso</text>
+<rect x="1234" y="1006" width="166" height="38" rx="10" fill="none" stroke="#76857A" stroke-width="1"/>
+<text x="1317.0" y="1029.68" font-size="13" font-weight="700" fill="#133326" text-anchor="middle">Cancelar pedido</text>
+<rect x="1234" y="1006" width="166" height="38" rx="10" fill="none" stroke="#A63F29" stroke-width="1.5"/>
+<circle cx="848" cy="170" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="848" y="174.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="850" cy="288" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="850" y="292.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="1284" cy="600" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1284" y="604.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+<circle cx="1186" cy="746" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1186" y="750.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+<circle cx="1234" cy="872" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1234" y="876.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+<circle cx="1410" cy="1010" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1410" y="1014.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">6</text>
+<circle cx="806" cy="186" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="806" y="190.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">7</text>
+<circle cx="226" cy="780" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="226" y="784.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">8</text>
+<circle cx="35" cy="1096" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="35" y="1100.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="54" y="1100.5" font-size="11.5" font-weight="500" fill="#133326">Dos estados separados en el encabezado (pedido y entrega)</text>
+<circle cx="35" cy="1118" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="35" y="1122.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="54" y="1122.5" font-size="11.5" font-weight="500" fill="#133326">Línea de tiempo con hora y quién hizo cada cambio (auditoría; incluye acciones “en nombre de”)</text>
+<circle cx="35" cy="1140" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="35" y="1144.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="54" y="1144.5" font-size="11.5" font-weight="500" fill="#133326">Selector de repartidor con situación (libre / en entrega / sin conexión); se puede asignar antes de que esté listo</text>
+<circle cx="35" cy="1162" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="35" y="1166.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="54" y="1166.5" font-size="11.5" font-weight="500" fill="#133326">Ubicación aproximada solo con entrega activa; sin mapa se muestra solo texto</text>
+<circle cx="735" cy="1096" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="735" y="1100.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="754" y="1100.5" font-size="11.5" font-weight="500" fill="#133326">Aviso al cliente: copiar enlace o abrir WhatsApp con texto (si Q-06 no incluye envío)</text>
+<circle cx="735" cy="1118" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="735" y="1122.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="754" y="1122.5" font-size="11.5" font-weight="500" fill="#133326">Cancelar: motivo obligatorio; bloqueado si la entrega ya fue retirada</text>
+<circle cx="735" cy="1140" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="735" y="1144.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">7</text>
+<text x="754" y="1144.5" font-size="11.5" font-weight="500" fill="#133326">Excepciones primero: sin asignar con pedido listo, entregas no entregadas</text>
+<circle cx="735" cy="1162" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="735" y="1166.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">8</text>
+<text x="754" y="1166.5" font-size="11.5" font-weight="500" fill="#133326">Mapa de repartidores activos (opcional, depende del proveedor D-09)</text></svg>

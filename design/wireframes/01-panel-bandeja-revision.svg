@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 980" width="1440" height="980" font-family="'Plus Jakarta Sans', Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">Wireframe 01 · Bandeja y revisión de borrador (P-03 / P-04)</title><desc id="d">Bandeja del panel en tres columnas: conversaciones, hilo con texto, audio transcripto y ubicación, y borrador de pedido armado por IA con campos dudosos y faltantes; el botón Confirmar está deshabilitado y explica qué falta.</desc><rect width="1440" height="980" fill="#E9E6DC"/><rect x="0" y="0" width="1440" height="44" rx="0" fill="#133326"/>
+<text x="20" y="28" font-size="16" font-weight="800" fill="#FFFFFF">Wireframe 01 · Bandeja y revisión de borrador (P-03 / P-04)</text>
+<text x="1420" y="28" font-size="12" font-weight="500" fill="#FEE8CB" text-anchor="end">Baja fidelidad · datos de ejemplo · propuesta (PROPOSED) · no es diseño final</text>
+<rect x="0" y="44" width="1440" height="52" rx="0" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<rect x="16" y="54" width="84" height="32" rx="8" fill="#133326"/>
+<text x="58" y="75" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">Llevi</text>
+<text x="112" y="75" font-size="13" font-weight="700" fill="#133326">Pizzería Don Gato</text>
+<rect x="300" y="60" width="142.83999999999997" height="20" rx="10.0" fill="#E6F3BC" stroke="#1F5A33" stroke-width="1"/>
+<text x="308" y="73.96" font-size="11" font-weight="700" fill="#1F5A33">●</text>
+<text x="320" y="73.96" font-size="11" font-weight="700" fill="#1F5A33">WhatsApp conectado</text>
+<rect x="880" y="54" width="300" height="32" rx="16" fill="#FAF8F2" stroke="#76857A" stroke-width="1"/>
+<text x="900" y="75" font-size="12" font-weight="500" fill="#4F5D54">Buscar cliente, teléfono o n.º de pedido  ( / )</text>
+<rect x="1200" y="54" width="36" height="32" rx="16" fill="#EEE9DB"/>
+<text x="1218" y="75" font-size="14" font-weight="700" fill="#4F5D54" text-anchor="middle">♪</text>
+<rect x="1250" y="54" width="170" height="32" rx="16" fill="#EEE9DB"/>
+<circle cx="1270" cy="70" r="10" fill="#5A8763"/>
+<text x="1286" y="75" font-size="12" font-weight="700" fill="#133326">Ana (owner)</text>
+<rect x="0" y="96" width="200" height="884" rx="0" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<rect x="10" y="110" width="180" height="38" rx="10" fill="#E6F3BC"/>
+<text x="26" y="134" font-size="14" font-weight="700" fill="#133326">Bandeja</text>
+<rect x="150" y="119" width="22.38" height="20" rx="10.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="158" y="132.96" font-size="11" font-weight="700" fill="#7A4E08">2</text>
+<text x="26" y="180" font-size="14" font-weight="600" fill="#4F5D54">Pedidos</text>
+<rect x="150" y="165" width="22.38" height="20" rx="10.0" fill="#EEE9DB" stroke="#76857A" stroke-width="1"/>
+<text x="158" y="178.96" font-size="11" font-weight="700" fill="#4F5D54">3</text>
+<text x="26" y="226" font-size="14" font-weight="600" fill="#4F5D54">Entregas</text>
+<rect x="150" y="211" width="22.38" height="20" rx="10.0" fill="#FBE3DD" stroke="#A63F29" stroke-width="1"/>
+<text x="158" y="224.96" font-size="11" font-weight="700" fill="#A63F29">1</text>
+<text x="26" y="272" font-size="14" font-weight="600" fill="#4F5D54">Repartidores</text>
+<text x="26" y="318" font-size="14" font-weight="600" fill="#4F5D54">Configuración</text>
+<rect x="216" y="108" width="296" height="760" rx="12" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="232" y="136" font-size="16" font-weight="800" fill="#133326">Conversaciones</text>
+<rect x="232" y="150" width="80" height="26" rx="13" fill="#133326"/>
+<text x="272" y="167" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Por revisar</text>
+<rect x="318" y="150" width="80" height="26" rx="13" fill="#EEE9DB"/>
+<text x="358" y="167" font-size="11.5" font-weight="700" fill="#4F5D54" text-anchor="middle">No leídas</text>
+<rect x="404" y="150" width="56" height="26" rx="13" fill="#EEE9DB"/>
+<text x="432" y="167" font-size="11.5" font-weight="700" fill="#4F5D54" text-anchor="middle">Todas</text>
+<rect x="222" y="192" width="284" height="76" rx="10" fill="#E6F3BC"/>
+<circle cx="250" cy="218" r="17" fill="#5A8763"/>
+<text x="250" y="223" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">C</text>
+<text x="278" y="214" font-size="13.5" font-weight="800" fill="#133326">Camila R.</text>
+<text x="494" y="214" font-size="11.5" font-weight="500" fill="#4F5D54" text-anchor="end">20:41</text>
+<text x="278" y="232" font-size="12" font-weight="500" fill="#4F5D54">🎤 Audio · 📍 Ubicación · Pago en ef…</text>
+<rect x="278" y="240" width="94.99" height="19" rx="9.5" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="286" y="253.28" font-size="10.5" font-weight="700" fill="#7A4E08">◔</text>
+<text x="298" y="253.28" font-size="10.5" font-weight="700" fill="#7A4E08">Por revisar</text>
+<circle cx="488" cy="248" r="9" fill="#AAD422" stroke="#133326" stroke-width="1"/>
+<text x="488" y="252" font-size="10.5" font-weight="800" fill="#133326" text-anchor="middle">2</text>
+<circle cx="250" cy="300" r="17" fill="#5A8763"/>
+<text x="250" y="305" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">M</text>
+<text x="278" y="296" font-size="13.5" font-weight="800" fill="#133326">Martín P.</text>
+<text x="494" y="296" font-size="11.5" font-weight="500" fill="#4F5D54" text-anchor="end">20:30</text>
+<text x="278" y="314" font-size="12" font-weight="500" fill="#4F5D54">Pasame el precio nomás</text>
+<rect x="278" y="322" width="94.99" height="19" rx="9.5" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="286" y="335.28" font-size="10.5" font-weight="700" fill="#7A4E08">◔</text>
+<text x="298" y="335.28" font-size="10.5" font-weight="700" fill="#7A4E08">Por revisar</text>
+<circle cx="488" cy="330" r="9" fill="#AAD422" stroke="#133326" stroke-width="1"/>
+<text x="488" y="334" font-size="10.5" font-weight="800" fill="#133326" text-anchor="middle">1</text>
+<circle cx="250" cy="382" r="17" fill="#5A8763"/>
+<text x="250" y="387" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">L</text>
+<text x="278" y="378" font-size="13.5" font-weight="800" fill="#133326">Lucía F.</text>
+<text x="494" y="378" font-size="11.5" font-weight="500" fill="#4F5D54" text-anchor="end">19:58</text>
+<text x="278" y="396" font-size="12" font-weight="500" fill="#4F5D54">¡Listo Lucía! Tu pedido está confi…</text>
+<rect x="278" y="404" width="125.44" height="19" rx="9.5" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1"/>
+<text x="286" y="417.28" font-size="10.5" font-weight="700" fill="#3E6B4A">✓</text>
+<text x="298" y="417.28" font-size="10.5" font-weight="700" fill="#3E6B4A">Confirmado #1041</text>
+<circle cx="250" cy="464" r="17" fill="#5A8763"/>
+<text x="250" y="469" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">D</text>
+<text x="278" y="460" font-size="13.5" font-weight="800" fill="#133326">Diego S.</text>
+<text x="494" y="460" font-size="11.5" font-weight="500" fill="#4F5D54" text-anchor="end">19:40</text>
+<text x="278" y="478" font-size="12" font-weight="500" fill="#4F5D54">¿Abren mañana al mediodía?</text>
+<rect x="278" y="486" width="76.9" height="19" rx="9.5" fill="#EEE9DB" stroke="#76857A" stroke-width="1"/>
+<text x="286" y="499.28" font-size="10.5" font-weight="700" fill="#4F5D54">Sin pedido</text>
+<text x="364.0" y="536" font-size="11" font-weight="500" fill="#4F5D54" text-anchor="middle">Atajos: ↑ ↓ cambiar · Enter confirmar · / buscar</text>
+<rect x="528" y="108" width="420" height="760" rx="12" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<circle cx="564" cy="144" r="18" fill="#5A8763"/>
+<text x="564" y="149" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">C</text>
+<text x="592" y="140" font-size="15" font-weight="800" fill="#133326">Camila R.</text>
+<text x="592" y="158" font-size="11.5" font-weight="500" fill="#4F5D54">+598 9X XXX XXX · WhatsApp</text>
+<line x1="528" y1="178" x2="948" y2="178" stroke="#E7E1D2" stroke-width="1"/>
+<rect x="529" y="179" width="418" height="688" rx="0" fill="#FAF7EF"/>
+<rect x="544" y="196" width="250" height="52" rx="12" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="556" y="218" font-size="12.5" font-weight="500" fill="#133326">Buenas! quiero hacer un pedido</text>
+<text x="556" y="238" font-size="10.5" font-weight="500" fill="#4F5D54">20:38</text>
+<rect x="544" y="262" width="330" height="160" rx="12" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="556" y="286" font-size="14" font-weight="800" fill="#133326">▶</text>
+<rect x="580" y="282.0" width="4" height="8" rx="2" fill="#5A8763"/>
+<rect x="589" y="278.0" width="4" height="16" rx="2" fill="#5A8763"/>
+<rect x="598" y="280.0" width="4" height="12" rx="2" fill="#5A8763"/>
+<rect x="607" y="276.0" width="4" height="20" rx="2" fill="#5A8763"/>
+<rect x="616" y="281.0" width="4" height="10" rx="2" fill="#5A8763"/>
+<rect x="625" y="277.0" width="4" height="18" rx="2" fill="#5A8763"/>
+<rect x="634" y="282.0" width="4" height="8" rx="2" fill="#5A8763"/>
+<rect x="643" y="279.0" width="4" height="14" rx="2" fill="#5A8763"/>
+<rect x="652" y="276.0" width="4" height="20" rx="2" fill="#5A8763"/>
+<rect x="661" y="281.5" width="4" height="9" rx="2" fill="#5A8763"/>
+<rect x="670" y="278.5" width="4" height="15" rx="2" fill="#5A8763"/>
+<rect x="679" y="282.0" width="4" height="8" rx="2" fill="#5A8763"/>
+<rect x="688" y="280.0" width="4" height="12" rx="2" fill="#5A8763"/>
+<rect x="697" y="277.5" width="4" height="17" rx="2" fill="#5A8763"/>
+<rect x="706" y="281.5" width="4" height="9" rx="2" fill="#5A8763"/>
+<rect x="715" y="279.5" width="4" height="13" rx="2" fill="#5A8763"/>
+<rect x="724" y="281.0" width="4" height="10" rx="2" fill="#5A8763"/>
+<rect x="733" y="282.5" width="4" height="7" rx="2" fill="#5A8763"/>
+<text x="830" y="291" font-size="11.5" font-weight="600" fill="#4F5D54">0:14</text>
+<rect x="556" y="310" width="306" height="84" rx="8" fill="#EEE9DB"/>
+<text x="566" y="328" font-size="10.5" font-weight="700" fill="#4F5D54">Transcripción automática (puede tener errores)</text>
+<text x="566" y="346" font-size="12.5" font-weight="400" fill="#133326">“Dos pizzas de muzzarella, una fainá y un</text>
+<text x="566" y="364" font-size="12.5" font-weight="400" fill="#133326">refresco grande, para llevar a casa.”</text>
+<text x="566" y="385" font-size="11" font-weight="700" fill="#3E6B4A">Editar transcripción</text>
+<text x="556" y="412" font-size="10.5" font-weight="500" fill="#4F5D54">20:39</text>
+<rect x="544" y="438" width="300" height="86" rx="12" fill="#FFFFFF" stroke="#AAD422" stroke-width="2.5" stroke-dasharray="6 4"/>
+<rect x="556" y="450" width="72" height="56" rx="8" fill="#E3EAD6" stroke="#E7E1D2" stroke-width="1"/>
+<circle cx="592" cy="476" r="7" fill="#AAD422" stroke="#133326" stroke-width="2"/>
+<text x="640" y="468" font-size="12.5" font-weight="700" fill="#133326">Ubicación compartida</text>
+<text x="640" y="486" font-size="11" font-weight="500" fill="#4F5D54">Zona centro · -31.71, -55.98</text>
+<text x="640" y="504" font-size="11.5" font-weight="700" fill="#3E6B4A">Abrir en mapa</text>
+<text x="556" y="520" font-size="10.5" font-weight="500" fill="#4F5D54">20:40</text>
+<rect x="544" y="538" width="270" height="52" rx="12" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="556" y="560" font-size="12.5" font-weight="500" fill="#133326">Pago en efectivo, gracias</text>
+<text x="556" y="580" font-size="10.5" font-weight="500" fill="#4F5D54">20:41</text>
+<rect x="540" y="796" width="396" height="56" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1" stroke-dasharray="5 3"/>
+<text x="554" y="820" font-size="11.5" font-weight="600" fill="#4F5D54">Responder por WhatsApp (solo si Q-06 lo incluye en el MVP)</text>
+<text x="554" y="838" font-size="11" font-weight="500" fill="#4F5D54">Mínimo: “Pedir dato por WhatsApp” (abre wa.me con texto)</text>
+<rect x="964" y="108" width="460" height="760" rx="12" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<rect x="980" y="118" width="120" height="32" rx="10" fill="#E6F3BC"/>
+<text x="1040" y="139" font-size="13" font-weight="800" fill="#133326" text-anchor="middle">Borrador</text>
+<rect x="1106" y="118" width="100" height="32" rx="10" fill="none"/>
+<text x="1156" y="139" font-size="13" font-weight="600" fill="#4F5D54" text-anchor="middle">Cliente</text>
+<line x1="964" y1="156" x2="1424" y2="156" stroke="#E7E1D2" stroke-width="1"/>
+<text x="984" y="182" font-size="16" font-weight="800" fill="#133326">Borrador del pedido</text>
+<rect x="984" y="192" width="257.67999999999995" height="20" rx="10.0" fill="#E6F3BC" stroke="#1F5A33" stroke-width="1"/>
+<text x="992" y="205.96" font-size="11" font-weight="700" fill="#1F5A33">✦</text>
+<text x="1004" y="205.96" font-size="11" font-weight="700" fill="#1F5A33">Armado por IA · requiere tu revisión</text>
+<text x="984" y="244" font-size="10.5" font-weight="700" fill="#4F5D54" letter-spacing="0.5">ÍTEMS</text>
+<rect x="984" y="252" width="420" height="36" rx="8" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<text x="996" y="275" font-size="13" font-weight="500" fill="#133326">2×  Pizza muzzarella</text>
+<text x="1386" y="276" font-size="13" font-weight="700" fill="#1F5A33">✓</text>
+<rect x="984" y="296" width="420" height="36" rx="8" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<text x="996" y="319" font-size="13" font-weight="500" fill="#133326">1×  Fainá</text>
+<text x="1386" y="320" font-size="13" font-weight="700" fill="#1F5A33">✓</text>
+<rect x="984" y="340" width="420" height="62" rx="8" fill="#FDF0D6" stroke="#B8710F" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="996" y="363" font-size="13" font-weight="600" fill="#7A4E08">1×  Refresco 1,5 L</text>
+<rect x="1324" y="348" width="64.53999999999999" height="20" rx="10.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="1332" y="361.78" font-size="10.5" font-weight="700" fill="#7A4E08">?</text>
+<text x="1344" y="361.78" font-size="10.5" font-weight="700" fill="#7A4E08">Revisá</text>
+<text x="996" y="384" font-size="11.5" font-weight="500" fill="#7A4E08">Dijo “refresco grande”: ¿cola o limón?</text>
+<rect x="1312" y="376" width="80" height="20" rx="10" fill="#FFFFFF" stroke="#B8710F" stroke-width="1"/>
+<text x="1352" y="390" font-size="10.5" font-weight="700" fill="#7A4E08" text-anchor="middle">Revisado</text>
+<text x="984" y="424" font-size="12" font-weight="700" fill="#3E6B4A">+ Agregar ítem</text>
+<text x="984" y="450" font-size="10.5" font-weight="700" fill="#4F5D54" letter-spacing="0.5">MODALIDAD</text>
+<rect x="984" y="456" width="200" height="36" rx="8" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<text x="994" y="478.5" font-size="13" font-weight="500" fill="#133326">Envío a domicilio</text>
+<text x="1166" y="479.0" font-size="13" font-weight="700" fill="#1F5A33">✓</text>
+<text x="1204" y="450" font-size="10.5" font-weight="700" fill="#4F5D54" letter-spacing="0.5">FORMA DE PAGO</text>
+<rect x="1204" y="456" width="200" height="36" rx="8" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<text x="1214" y="478.5" font-size="13" font-weight="500" fill="#133326">Efectivo</text>
+<text x="1386" y="479.0" font-size="13" font-weight="700" fill="#1F5A33">✓</text>
+<text x="984" y="516" font-size="10.5" font-weight="700" fill="#4F5D54" letter-spacing="0.5">DIRECCIÓN</text>
+<rect x="984" y="522" width="420" height="38" rx="8" fill="#FDF0D6" stroke="#B8710F" stroke-width="2"/>
+<text x="994" y="545.5" font-size="13" font-weight="500" fill="#7A4E08" font-style="italic">—</text>
+<rect x="1344" y="531.0" width="58.45" height="20" rx="10.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="1352" y="544.78" font-size="10.5" font-weight="700" fill="#7A4E08">!</text>
+<text x="1364" y="544.78" font-size="10.5" font-weight="700" fill="#7A4E08">Falta</text>
+<text x="984" y="578" font-size="11.5" font-weight="700" fill="#3E6B4A">Usar ubicación recibida (Zona centro)</text>
+<text x="1214" y="578" font-size="11.5" font-weight="700" fill="#3E6B4A">Pedir dato por WhatsApp</text>
+<text x="984" y="600" font-size="10.5" font-weight="700" fill="#4F5D54" letter-spacing="0.5">NOTAS (OPCIONAL)</text>
+<rect x="984" y="606" width="420" height="36" rx="8" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<text x="994" y="628.5" font-size="13" font-weight="500" fill="#133326">Sin cebolla</text>
+<line x1="964" y1="716" x2="1424" y2="716" stroke="#E7E1D2" stroke-width="1"/>
+<rect x="984" y="728" width="420" height="40" rx="8" fill="#FDF0D6"/>
+<text x="996" y="753" font-size="12.5" font-weight="700" fill="#7A4E08">Falta: dirección  ·  Revisar: refresco (1)</text>
+<rect x="984" y="780" width="110" height="44" rx="10" fill="none" stroke="#76857A" stroke-width="1"/>
+<text x="1039.0" y="806.68" font-size="13" font-weight="700" fill="#133326" text-anchor="middle">Rechazar</text>
+<rect x="1106" y="780" width="298" height="44" rx="10" fill="#E2DFD3" stroke="#C9C6BA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1255.0" y="807.04" font-size="14" font-weight="700" fill="#6B756E" text-anchor="middle">Confirmar pedido</text>
+<text x="984" y="844" font-size="11.5" font-weight="500" fill="#4F5D54">Confirmar y pasar al siguiente (Enter) — habilitado cuando no falta nada</text>
+<path d="M 972 570 C 934 570, 828 481, 818 481" fill="None" stroke="#B8710F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="470" cy="70" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="470" y="74.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="188" cy="124" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="188" y="128.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="874" cy="268" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="874" y="272.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+<circle cx="836" cy="418" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="836" y="422.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+<circle cx="978" cy="342" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="978" y="346.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+<circle cx="978" cy="526" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="978" y="530.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">6</text>
+<circle cx="1384" cy="772" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1384" y="776.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">7</text>
+<circle cx="1216" cy="178" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1216" y="182.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">8</text>
+<circle cx="35" cy="896" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="35" y="900.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="54" y="900.5" font-size="12" font-weight="500" fill="#133326">Estado de WhatsApp siempre visible en la barra superior (desconectado = banner rojo global)</text>
+<circle cx="35" cy="918" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="35" y="922.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="54" y="922.5" font-size="12" font-weight="500" fill="#133326">Insignias: cantidad de pedidos por revisar; el lateral nunca pierde esa cuenta</text>
+<circle cx="35" cy="940" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="35" y="944.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="54" y="944.5" font-size="12" font-weight="500" fill="#133326">Audio con reproductor y transcripción rotulada como automática; falla = reintentar o escuchar en WhatsApp</text>
+<circle cx="35" cy="962" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="35" y="966.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="54" y="966.5" font-size="12" font-weight="500" fill="#133326">Tocar un campo resalta el mensaje de origen (borde punteado lima)</text>
+<circle cx="735" cy="896" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="735" y="900.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="754" y="900.5" font-size="12" font-weight="500" fill="#133326">Campo dudoso: borde punteado ámbar + ícono + etiqueta “Revisá” + motivo + “Revisado”</text>
+<circle cx="735" cy="918" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="735" y="922.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="754" y="922.5" font-size="12" font-weight="500" fill="#133326">Campo esencial faltante: ámbar fuerte + etiqueta “Falta”, con atajos para resolverlo</text>
+<circle cx="735" cy="940" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="735" y="944.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">7</text>
+<text x="754" y="944.5" font-size="12" font-weight="500" fill="#133326">Confirmar deshabilitado e indica exactamente qué falta; nunca se confirma con esenciales faltantes</text>
+<circle cx="735" cy="962" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="735" y="966.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">8</text>
+<text x="754" y="966.5" font-size="12" font-weight="500" fill="#133326">Marca de IA visible: la IA propone, la persona revisa (D-04)</text></svg>

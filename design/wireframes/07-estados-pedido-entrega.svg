@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 1070" width="1640" height="1070" font-family="'Plus Jakarta Sans', Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">Wireframe 07 · Estados de pedido y de entrega, con rol que ejecuta cada transición</title><desc id="d">Dos máquinas de estado separadas. Pedido: draft, awaiting_review, confirmed, preparing, ready, completed, cancelled, rejected. Entrega: unassigned, offered, accepted, at_pickup, picked_up, in_transit, delivered, failed, returned. Cada flecha indica el rol que la ejecuta.</desc><rect width="1640" height="1070" fill="#E9E6DC"/><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#133326"/></marker><marker id="ard" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4F5D54"/></marker></defs>
+<rect x="0" y="0" width="1640" height="44" rx="0" fill="#133326"/>
+<text x="20" y="28" font-size="16" font-weight="800" fill="#FFFFFF">Wireframe 07 · Estados de pedido y de entrega, con rol que ejecuta cada transición</text>
+<text x="1620" y="28" font-size="12" font-weight="500" fill="#FEE8CB" text-anchor="end">Diagrama · propuesta (PROPOSED) · la autoridad es el backend (docs/04) · matrices completas en docs/02 §2</text>
+<text x="24" y="74" font-size="15" font-weight="800" fill="#133326">PEDIDO  ·  order.status</text>
+<rect x="40" y="150" width="160" height="42" rx="12" fill="#EEE9DB" stroke="#76857A" stroke-width="1.5"/>
+<text x="120.0" y="175.5" font-size="13" font-weight="800" fill="#4F5D54" text-anchor="middle">draft</text>
+<rect x="280" y="150" width="160" height="42" rx="12" fill="#FDF0D6" stroke="#B8710F" stroke-width="1.5"/>
+<text x="360.0" y="175.5" font-size="13" font-weight="800" fill="#7A4E08" text-anchor="middle">awaiting_review</text>
+<rect x="520" y="150" width="160" height="42" rx="12" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1.5"/>
+<text x="600.0" y="175.5" font-size="13" font-weight="800" fill="#3E6B4A" text-anchor="middle">confirmed</text>
+<rect x="760" y="150" width="160" height="42" rx="12" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1.5"/>
+<text x="840.0" y="175.5" font-size="13" font-weight="800" fill="#3E6B4A" text-anchor="middle">preparing</text>
+<rect x="1000" y="150" width="160" height="42" rx="12" fill="#E6F3BC" stroke="#1F5A33" stroke-width="1.5"/>
+<text x="1080.0" y="175.5" font-size="13" font-weight="800" fill="#1F5A33" text-anchor="middle">ready</text>
+<rect x="1240" y="150" width="160" height="42" rx="12" fill="#E6F3BC" stroke="#133326" stroke-width="3"/>
+<text x="1320.0" y="175.5" font-size="13" font-weight="800" fill="#1F5A33" text-anchor="middle">completed</text>
+<rect x="280" y="300" width="160" height="42" rx="12" fill="#FBE3DD" stroke="#133326" stroke-width="3"/>
+<text x="360.0" y="325.5" font-size="13" font-weight="800" fill="#A63F29" text-anchor="middle">rejected</text>
+<rect x="760" y="320" width="160" height="42" rx="12" fill="#EEE9DB" stroke="#133326" stroke-width="3"/>
+<text x="840.0" y="345.5" font-size="13" font-weight="800" fill="#4F5D54" text-anchor="middle">cancelled</text>
+<path d="M 200 171 L 280 171" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="209.775" y="161.0" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="209.775" y="161.0" width="20" height="20" rx="10" fill="#B9B5A6"/>
+<text x="219.775" y="175.0" font-size="10" font-weight="800" fill="#133326" text-anchor="middle">⚙</text>
+<text x="234.775" y="175.0" font-size="10.5" font-weight="700" fill="#133326">TO-02</text>
+<path d="M 440 171 L 520 171" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="449.775" y="161.0" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="449.775" y="161.0" width="20" height="20" rx="10" fill="#133326"/>
+<text x="459.775" y="175.0" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="474.775" y="175.0" font-size="10.5" font-weight="700" fill="#133326">TO-04</text>
+<path d="M 680 171 L 760 171" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="689.775" y="161.0" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="689.775" y="161.0" width="20" height="20" rx="10" fill="#133326"/>
+<text x="699.775" y="175.0" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="714.775" y="175.0" font-size="10.5" font-weight="700" fill="#133326">TO-07</text>
+<path d="M 920 171 L 1000 171" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="929.775" y="161.0" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="929.775" y="161.0" width="20" height="20" rx="10" fill="#133326"/>
+<text x="939.775" y="175.0" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="954.775" y="175.0" font-size="10.5" font-weight="700" fill="#133326">TO-08</text>
+<path d="M 1160 171 L 1240 171" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="1169.775" y="161.0" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="1169.775" y="161.0" width="20" height="20" rx="10" fill="#133326"/>
+<text x="1179.775" y="175.0" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="1194.775" y="175.0" font-size="10.5" font-weight="700" fill="#133326">TO-10</text>
+<path d="M 120 150 Q 300 88 560 150" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="253.235" y="109.0" width="133.52999999999997" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="253.235" y="109.0" width="20" height="20" rx="10" fill="#133326"/>
+<text x="263.235" y="123.0" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="278.235" y="123.0" font-size="10.5" font-weight="700" fill="#133326">TO-03 solo manual</text>
+<path d="M 640 150 Q 790 94 1040 150" fill="none" stroke="#4F5D54" stroke-width="2" stroke-dasharray='6 4' marker-end="url(#ard)"/>
+<rect x="745.19" y="112.0" width="139.62" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="745.19" y="112.0" width="20" height="20" rx="10" fill="#133326"/>
+<text x="755.19" y="126.0" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="770.19" y="126.0" font-size="10.5" font-weight="700" fill="#133326">TO-09 atajo (OPEN)</text>
+<path d="M 360 192 L 360 300" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="329.775" y="236.0" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="329.775" y="236.0" width="20" height="20" rx="10" fill="#133326"/>
+<text x="339.775" y="250.0" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="354.775" y="250.0" font-size="10.5" font-weight="700" fill="#133326">TO-05</text>
+<path d="M 100 192 Q 80 330 280 330" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="108.32500000000002" y="302.055" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="108.32500000000002" y="302.055" width="20" height="20" rx="10" fill="#133326"/>
+<text x="118.32500000000002" y="316.055" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="133.32500000000002" y="316.055" font-size="10.5" font-weight="700" fill="#133326">TO-06</text>
+<path d="M 600 192 Q 560 300 780 320" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<path d="M 840 192 L 840 320" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<path d="M 1080 192 Q 1000 300 900 320" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="517.83" y="336" width="188.33999999999997" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="517.83" y="336" width="20" height="20" rx="10" fill="#133326"/>
+<text x="527.83" y="350" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="542.83" y="350" font-size="10.5" font-weight="700" fill="#133326">TO-11 · motivo obligatorio</text>
+<text x="1040" y="280" font-size="12" font-weight="700" fill="#4F5D54">Terminales (borde grueso): completed · cancelled · rejected</text>
+<text x="1040" y="300" font-size="12" font-weight="700" fill="#A63F29">La IA / system NUNCA ejecuta awaiting_review → confirmed (CONFIRMED, D-04).</text>
+<text x="1040" y="320" font-size="12" font-weight="500" fill="#4F5D54">TO-10: ready → completed lo hace system al pasar la entrega a delivered;</text>
+<text x="1040" y="336" font-size="12" font-weight="500" fill="#4F5D54">o staff* cuando es retiro en el local.</text>
+<text x="1040" y="360" font-size="12" font-weight="500" fill="#4F5D54">Bloqueo: no se cancela con la entrega en picked_up / in_transit.</text>
+<text x="1040" y="380" font-size="12" font-weight="500" fill="#4F5D54">TO-12: deshacer un paso (preparing → confirmed, ready → preparing), staff*.</text>
+<text x="24" y="504" font-size="15" font-weight="800" fill="#133326">ENTREGA  ·  delivery.status  (solo pedidos con envío, ya confirmados)</text>
+<rect x="24" y="520" width="1592" height="4" rx="2" fill="#AAD422"/>
+<rect x="40" y="560" width="150" height="42" rx="12" fill="#EEE9DB" stroke="#76857A" stroke-width="1.5"/>
+<text x="115.0" y="585.5" font-size="13" font-weight="800" fill="#4F5D54" text-anchor="middle">unassigned</text>
+<rect x="260" y="560" width="150" height="42" rx="12" fill="#FDF0D6" stroke="#B8710F" stroke-width="1.5"/>
+<text x="335.0" y="585.5" font-size="13" font-weight="800" fill="#7A4E08" text-anchor="middle">offered</text>
+<rect x="480" y="560" width="150" height="42" rx="12" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1.5"/>
+<text x="555.0" y="585.5" font-size="13" font-weight="800" fill="#3E6B4A" text-anchor="middle">accepted</text>
+<rect x="700" y="560" width="150" height="42" rx="12" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1.5"/>
+<text x="775.0" y="585.5" font-size="13" font-weight="800" fill="#3E6B4A" text-anchor="middle">at_pickup</text>
+<rect x="920" y="560" width="150" height="42" rx="12" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1.5"/>
+<text x="995.0" y="585.5" font-size="13" font-weight="800" fill="#3E6B4A" text-anchor="middle">picked_up</text>
+<rect x="1140" y="560" width="150" height="42" rx="12" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1.5"/>
+<text x="1215.0" y="585.5" font-size="13" font-weight="800" fill="#3E6B4A" text-anchor="middle">in_transit</text>
+<rect x="1400" y="560" width="150" height="42" rx="12" fill="#E6F3BC" stroke="#133326" stroke-width="3"/>
+<text x="1475.0" y="585.5" font-size="13" font-weight="800" fill="#1F5A33" text-anchor="middle">delivered</text>
+<rect x="1140" y="720" width="150" height="42" rx="12" fill="#FBE3DD" stroke="#A63F29" stroke-width="1.5"/>
+<text x="1215.0" y="745.5" font-size="13" font-weight="800" fill="#A63F29" text-anchor="middle">failed</text>
+<rect x="1400" y="720" width="150" height="42" rx="12" fill="#EEE9DB" stroke="#133326" stroke-width="3"/>
+<text x="1475.0" y="745.5" font-size="13" font-weight="800" fill="#4F5D54" text-anchor="middle">returned</text>
+<rect x="40" y="720" width="150" height="42" rx="12" fill="#EEE9DB" stroke="#133326" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="115.0" y="745.5" font-size="13" font-weight="800" fill="#4F5D54" text-anchor="middle">cancelled*</text>
+<path d="M 190 581 L 260 581" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="176.505" y="571.0" width="96.99" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="176.505" y="571.0" width="20" height="20" rx="10" fill="#133326"/>
+<text x="186.505" y="585.0" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="201.505" y="585.0" font-size="10.5" font-weight="700" fill="#133326">TD-02 offer</text>
+<path d="M 410 581 L 480 581" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="414.775" y="571.0" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="414.775" y="571.0" width="20" height="20" rx="10" fill="#AAD422"/>
+<text x="424.775" y="585.0" font-size="10" font-weight="800" fill="#133326" text-anchor="middle">D</text>
+<text x="439.775" y="585.0" font-size="10.5" font-weight="700" fill="#133326">TD-04</text>
+<path d="M 630 581 L 700 581" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="634.775" y="571.0" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="634.775" y="571.0" width="20" height="20" rx="10" fill="#AAD422"/>
+<text x="644.775" y="585.0" font-size="10" font-weight="800" fill="#133326" text-anchor="middle">D</text>
+<text x="659.775" y="585.0" font-size="10.5" font-weight="700" fill="#133326">TD-07</text>
+<path d="M 850 581 L 920 581" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="854.775" y="571.0" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="854.775" y="571.0" width="20" height="20" rx="10" fill="#AAD422"/>
+<text x="864.775" y="585.0" font-size="10" font-weight="800" fill="#133326" text-anchor="middle">D</text>
+<text x="879.775" y="585.0" font-size="10.5" font-weight="700" fill="#133326">TD-08</text>
+<path d="M 1070 581 L 1140 581" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="1074.775" y="571.0" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="1074.775" y="571.0" width="20" height="20" rx="10" fill="#AAD422"/>
+<text x="1084.775" y="585.0" font-size="10" font-weight="800" fill="#133326" text-anchor="middle">D</text>
+<text x="1099.775" y="585.0" font-size="10.5" font-weight="700" fill="#133326">TD-09</text>
+<path d="M 1290 581 L 1400 581" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="1314.775" y="571.0" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="1314.775" y="571.0" width="20" height="20" rx="10" fill="#AAD422"/>
+<text x="1324.775" y="585.0" font-size="10" font-weight="800" fill="#133326" text-anchor="middle">D</text>
+<text x="1339.775" y="585.0" font-size="10.5" font-weight="700" fill="#133326">TD-10</text>
+<path d="M 115 560 Q 375 500 555 560" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="303.46" y="520.0" width="103.08" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="303.46" y="520.0" width="20" height="20" rx="10" fill="#133326"/>
+<text x="313.46" y="534.0" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="328.46" y="534.0" font-size="10.5" font-weight="700" fill="#133326">TD-03 direct</text>
+<path d="M 580 560 Q 790 504 970 560" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="706.6" y="522.0" width="151.8" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="706.6" y="522.0" width="20" height="20" rx="10" fill="#AAD422"/>
+<text x="716.6" y="536.0" font-size="10" font-weight="800" fill="#133326" text-anchor="middle">D</text>
+<text x="731.6" y="536.0" font-size="10.5" font-weight="700" fill="#133326">TD-08 (pedido ready)</text>
+<path d="M 300 602 Q 230 636 150 602" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="197.275" y="621.0" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="197.275" y="621.0" width="20" height="20" rx="10" fill="#AAD422"/>
+<text x="207.275" y="635.0" font-size="10" font-weight="800" fill="#133326" text-anchor="middle">D</text>
+<text x="222.275" y="635.0" font-size="10.5" font-weight="700" fill="#133326">TD-05</text>
+<text x="190" y="660" font-size="10.5" font-weight="500" fill="#4F5D54" text-anchor="middle">rechaza · vence (system) · retira oferta (staff*)</text>
+<path d="M 520 602 Q 280 690 80 602" fill="none" stroke="#4F5D54" stroke-width="2" stroke-dasharray='6 4' marker-end="url(#ard)"/>
+<rect x="219.325" y="674" width="121.35" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="219.325" y="674" width="20" height="20" rx="10" fill="#133326"/>
+<text x="229.325" y="688" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="244.325" y="688" font-size="10.5" font-weight="700" fill="#133326">TD-06 reasignar</text>
+<path d="M 1020 602 Q 1050 690 1160 720" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<path d="M 1215 602 L 1215 720" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="1157.37" y="651.0" width="115.25999999999999" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="1157.37" y="651.0" width="20" height="20" rx="10" fill="#AAD422"/>
+<text x="1167.37" y="665.0" font-size="10" font-weight="800" fill="#133326" text-anchor="middle">D</text>
+<text x="1182.37" y="665.0" font-size="10.5" font-weight="700" fill="#133326">TD-11 · motivo</text>
+<path d="M 1290 741 L 1400 741" fill="none" stroke="#133326" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="1314.775" y="731.0" width="60.45" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="1314.775" y="731.0" width="20" height="20" rx="10" fill="#AAD422"/>
+<text x="1324.775" y="745.0" font-size="10" font-weight="800" fill="#133326" text-anchor="middle">D</text>
+<text x="1339.775" y="745.0" font-size="10.5" font-weight="700" fill="#133326">TD-13</text>
+<path d="M 1180 762 Q 500 890 60 602" fill="none" stroke="#4F5D54" stroke-width="2" stroke-dasharray='6 4' marker-end="url(#ard)"/>
+<rect x="699.325" y="812" width="121.35" height="20" rx="10" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<rect x="699.325" y="812" width="20" height="20" rx="10" fill="#133326"/>
+<text x="709.325" y="826" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="724.325" y="826" font-size="10.5" font-weight="700" fill="#133326">TD-14 reintento</text>
+<text x="40" y="784" font-size="10.5" font-weight="500" fill="#4F5D54">Extensión propuesta: cierra la entrega si el pedido</text>
+<text x="40" y="798" font-size="10.5" font-weight="500" fill="#4F5D54">se cancela antes del retiro (TD-12, system)</text>
+<rect x="480" y="616" width="1" height="1" rx="0" fill="none"/>
+<rect x="480" y="530" width="810" height="0.1" rx="0" fill="none"/>
+<text x="40" y="880" font-size="11.5" font-weight="700" fill="#1F5A33">GPS capturado: accepted → in_transit; se detiene en delivered / failed (CONFIRMED que se detiene al terminar)</text>
+<text x="40" y="900" font-size="11.5" font-weight="700" fill="#1F5A33">Cliente ve ubicación: solo picked_up e in_transit (PROPOSED)</text>
+<text x="24" y="977" font-size="12.5" font-weight="800" fill="#133326">Quién ejecuta:</text>
+<rect x="150" y="963" width="24" height="20" rx="10" fill="#133326"/>
+<text x="162" y="977" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="182" y="977" font-size="12.5" font-weight="600" fill="#133326">owner / staff</text>
+<rect x="340" y="963" width="24" height="20" rx="10" fill="#AAD422"/>
+<text x="352" y="977" font-size="11" font-weight="800" fill="#133326" text-anchor="middle">D</text>
+<text x="372" y="977" font-size="12.5" font-weight="600" fill="#133326">driver</text>
+<rect x="530" y="963" width="24" height="20" rx="10" fill="#B9B5A6"/>
+<text x="542" y="977" font-size="11" font-weight="800" fill="#133326" text-anchor="middle">⚙</text>
+<text x="562" y="977" font-size="12.5" font-weight="600" fill="#133326">system</text>
+<line x1="740" y1="971" x2="790" y2="971" stroke="#4F5D54" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="800" y="976" font-size="12.5" font-weight="600" fill="#133326">= retroceso / opcional / a validar</text>
+<text x="24" y="1005" font-size="12.5" font-weight="500" fill="#4F5D54">Pedido y entrega son ciclos independientes (CONFIRMED, D-07). Al confirmar un pedido con envío, el sistema crea la entrega en unassigned (TD-01).</text>
+<text x="24" y="1025" font-size="12.5" font-weight="500" fill="#4F5D54">Al pasar la entrega a delivered, el pedido pasa a completed (TO-10). Si la entrega queda failed, el pedido sigue en ready con alerta hasta que el comercio decida.</text>
+<text x="24" y="1045" font-size="12.5" font-weight="500" fill="#4F5D54">assignment_mode = direct omite offered. at_pickup es opcional. cancelled* no está en la lista base del equipo: propuesta pendiente de decisión del líder/backend.</text></svg>

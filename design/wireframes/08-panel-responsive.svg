@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 920" width="1500" height="920" font-family="'Plus Jakarta Sans', Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">Wireframe 08 · Panel responsive: tablet y celular (P-03 / P-04)</title><desc id="d">La bandeja del panel en tablet (dos columnas con el borrador como hoja inferior) y en celular (tres pantallas apiladas: lista, hilo y borrador), con navegación inferior y botón Confirmar fijo.</desc><rect width="1500" height="920" fill="#E9E6DC"/><rect x="0" y="0" width="1500" height="44" rx="0" fill="#133326"/>
+<text x="20" y="28" font-size="16" font-weight="800" fill="#FFFFFF">Wireframe 08 · Panel responsive: tablet y celular (P-03 / P-04)</text>
+<text x="1480" y="28" font-size="12" font-weight="500" fill="#FEE8CB" text-anchor="end">Baja fidelidad · datos de ejemplo · propuesta (PROPOSED) · breakpoints: ≥1280 · 1024–1279 · 768–1023 · &lt;768</text>
+<text x="304.0" y="72" font-size="13" font-weight="800" fill="#133326" text-anchor="middle">Tablet · 768–1023 px</text>
+<rect x="24" y="84" width="560" height="720" rx="26" fill="#101A15"/>
+<rect x="34" y="94" width="540" height="700" rx="18" fill="#F7F4EC"/>
+<rect x="34" y="94" width="540" height="44" rx="0" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="48" y="122" font-size="14" font-weight="800" fill="#133326">Llevi</text>
+<rect x="104" y="106" width="127.17999999999999" height="18" rx="9.0" fill="#E6F3BC" stroke="#1F5A33" stroke-width="1"/>
+<text x="112" y="118.42" font-size="9.5" font-weight="700" fill="#1F5A33">●</text>
+<text x="124" y="118.42" font-size="9.5" font-weight="700" fill="#1F5A33">WhatsApp conectado</text>
+<text x="560" y="122" font-size="13" font-weight="600" fill="#4F5D54" text-anchor="end">🔍   ♪</text>
+<rect x="42" y="146" width="180" height="440" rx="10" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<rect x="46" y="156" width="172" height="58" rx="8" fill="#E6F3BC"/>
+<circle cx="66" cy="180" r="12" fill="#5A8763"/>
+<text x="84" y="178" font-size="12" font-weight="800" fill="#133326">Camila R.</text>
+<rect x="84" y="186" width="73.41999999999999" height="16" rx="8.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="92" y="197.24" font-size="9" font-weight="700" fill="#7A4E08">Por revisar</text>
+<circle cx="66" cy="244" r="12" fill="#5A8763"/>
+<text x="84" y="242" font-size="12" font-weight="800" fill="#133326">Martín P.</text>
+<rect x="84" y="250" width="73.41999999999999" height="16" rx="8.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="92" y="261.24" font-size="9" font-weight="700" fill="#7A4E08">Por revisar</text>
+<circle cx="66" cy="308" r="12" fill="#5A8763"/>
+<text x="84" y="306" font-size="12" font-weight="800" fill="#133326">Lucía F.</text>
+<rect x="84" y="314" width="68.19999999999999" height="16" rx="8.0" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1"/>
+<text x="92" y="325.24" font-size="9" font-weight="700" fill="#3E6B4A">Confirmado</text>
+<circle cx="66" cy="372" r="12" fill="#5A8763"/>
+<text x="84" y="370" font-size="12" font-weight="800" fill="#133326">Diego S.</text>
+<rect x="84" y="378" width="68.19999999999999" height="16" rx="8.0" fill="#EEE9DB" stroke="#76857A" stroke-width="1"/>
+<text x="92" y="389.24" font-size="9" font-weight="700" fill="#4F5D54">Sin pedido</text>
+<rect x="230" y="146" width="336" height="440" rx="10" fill="#FAF7EF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="244" y="170" font-size="13" font-weight="800" fill="#133326">Camila R.</text>
+<rect x="244" y="184" width="170" height="40" rx="10" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="254" y="208" font-size="11" font-weight="600" fill="#4F5D54">▶ ▮▮▯▮▮▯▮ 0:14</text>
+<rect x="244" y="234" width="140" height="40" rx="10" fill="#FFFFFF" stroke="#AAD422" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="254" y="258" font-size="11" font-weight="600" fill="#133326">📍 Ubicación</text>
+<rect x="34" y="474" width="540" height="268" rx="18" fill="#FFFFFF" stroke="#76857A" stroke-width="1.5"/>
+<rect x="280.0" y="482" width="48" height="5" rx="3" fill="#E7E1D2"/>
+<text x="50" y="512" font-size="14" font-weight="800" fill="#133326">Borrador del pedido</text>
+<rect x="224" y="498" width="226.35999999999999" height="18" rx="9.0" fill="#E6F3BC" stroke="#1F5A33" stroke-width="1"/>
+<text x="232" y="510.42" font-size="9.5" font-weight="700" fill="#1F5A33">✦</text>
+<text x="244" y="510.42" font-size="9.5" font-weight="700" fill="#1F5A33">Armado por IA · requiere tu revisión</text>
+<text x="50" y="540" font-size="12" font-weight="500" fill="#133326">2× Pizza muzzarella · 1× Fainá</text>
+<rect x="50" y="550" width="508" height="30" rx="8" fill="#FDF0D6" stroke="#B8710F" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="60" y="570" font-size="11.5" font-weight="600" fill="#7A4E08">1× Refresco 1,5 L — ¿cola o limón?</text>
+<rect x="474" y="556" width="61.059999999999995" height="18" rx="9.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="482" y="568.42" font-size="9.5" font-weight="700" fill="#7A4E08">?</text>
+<text x="494" y="568.42" font-size="9.5" font-weight="700" fill="#7A4E08">Revisá</text>
+<rect x="50" y="588" width="508" height="30" rx="8" fill="#FDF0D6" stroke="#B8710F" stroke-width="2"/>
+<text x="60" y="608" font-size="11.5" font-weight="600" fill="#7A4E08">Dirección</text>
+<rect x="484" y="594" width="55.55" height="18" rx="9.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="492" y="606.42" font-size="9.5" font-weight="700" fill="#7A4E08">!</text>
+<text x="504" y="606.42" font-size="9.5" font-weight="700" fill="#7A4E08">Falta</text>
+<text x="50" y="642" font-size="11.5" font-weight="700" fill="#7A4E08">Falta: dirección · Revisar: refresco (1)</text>
+<rect x="50" y="654" width="100" height="40" rx="10" fill="none" stroke="#76857A" stroke-width="1"/>
+<text x="100.0" y="678.32" font-size="12" font-weight="700" fill="#133326" text-anchor="middle">Rechazar</text>
+<rect x="160" y="654" width="398" height="40" rx="10" fill="#E2DFD3" stroke="#C9C6BA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="359.0" y="678.68" font-size="13" font-weight="700" fill="#6B756E" text-anchor="middle">Confirmar pedido</text>
+<rect x="34" y="742" width="540" height="52" rx="0" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<circle cx="88.0" cy="759" r="7" fill="#133326" stroke="#133326" stroke-width="2"/>
+<text x="88.0" y="782" font-size="9.5" font-weight="800" fill="#133326" text-anchor="middle">Bandeja</text>
+<circle cx="196.0" cy="759" r="7" fill="none" stroke="#76857A" stroke-width="2"/>
+<text x="196.0" y="782" font-size="9.5" font-weight="500" fill="#4F5D54" text-anchor="middle">Pedidos</text>
+<circle cx="304.0" cy="759" r="7" fill="none" stroke="#76857A" stroke-width="2"/>
+<text x="304.0" y="782" font-size="9.5" font-weight="500" fill="#4F5D54" text-anchor="middle">Entregas</text>
+<circle cx="412.0" cy="759" r="7" fill="none" stroke="#76857A" stroke-width="2"/>
+<text x="412.0" y="782" font-size="9.5" font-weight="500" fill="#4F5D54" text-anchor="middle">Repart.</text>
+<circle cx="520.0" cy="759" r="7" fill="none" stroke="#76857A" stroke-width="2"/>
+<text x="520.0" y="782" font-size="9.5" font-weight="500" fill="#4F5D54" text-anchor="middle">Config.</text>
+<rect x="96.0" y="744" width="21.22" height="15" rx="7.5" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="104.0" y="754.74" font-size="9" font-weight="700" fill="#7A4E08">2</text>
+<rect x="620" y="84" width="270" height="640" rx="34" fill="#101A15"/>
+<rect x="628" y="92" width="254" height="624" rx="27" fill="#F7F4EC"/>
+<rect x="717.0" y="98" width="76" height="14" rx="7" fill="#101A15"/>
+<text x="755.0" y="74" font-size="13" font-weight="800" fill="#133326" text-anchor="middle">Celular &lt;768 · Lista</text>
+<rect x="920" y="84" width="270" height="640" rx="34" fill="#101A15"/>
+<rect x="928" y="92" width="254" height="624" rx="27" fill="#F7F4EC"/>
+<rect x="1017.0" y="98" width="76" height="14" rx="7" fill="#101A15"/>
+<text x="1055.0" y="74" font-size="13" font-weight="800" fill="#133326" text-anchor="middle">Celular · Hilo</text>
+<rect x="1220" y="84" width="270" height="640" rx="34" fill="#101A15"/>
+<rect x="1228" y="92" width="254" height="624" rx="27" fill="#F7F4EC"/>
+<rect x="1317.0" y="98" width="76" height="14" rx="7" fill="#101A15"/>
+<text x="1355.0" y="74" font-size="13" font-weight="800" fill="#133326" text-anchor="middle">Celular · Borrador (pantalla completa)</text>
+<rect x="628" y="118" width="254" height="40" rx="0" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="638" y="144" font-size="15" font-weight="800" fill="#133326">Bandeja</text>
+<rect x="760" y="128" width="71.1" height="18" rx="9.0" fill="#E6F3BC" stroke="#1F5A33" stroke-width="1"/>
+<text x="768" y="140.42" font-size="9.5" font-weight="700" fill="#1F5A33">WhatsApp ●</text>
+<rect x="638" y="168" width="74" height="26" rx="13" fill="#133326"/>
+<text x="675" y="185" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Por revisar</text>
+<rect x="718" y="168" width="74" height="26" rx="13" fill="#EEE9DB"/>
+<text x="755" y="185" font-size="10.5" font-weight="700" fill="#4F5D54" text-anchor="middle">No leídas</text>
+<rect x="798" y="168" width="74" height="26" rx="13" fill="#EEE9DB"/>
+<text x="835" y="185" font-size="10.5" font-weight="700" fill="#4F5D54" text-anchor="middle">Todas</text>
+<rect x="632" y="206" width="246" height="68" rx="10" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<circle cx="656" cy="234" r="14" fill="#5A8763"/>
+<text x="680" y="232" font-size="13" font-weight="800" fill="#133326">Camila R.</text>
+<text x="860" y="232" font-size="10.5" font-weight="500" fill="#4F5D54" text-anchor="end">20:41</text>
+<rect x="680" y="242" width="79.8" height="18" rx="9.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="688" y="254.6" font-size="10" font-weight="700" fill="#7A4E08">Por revisar</text>
+<rect x="632" y="282" width="246" height="68" rx="10" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<circle cx="656" cy="310" r="14" fill="#5A8763"/>
+<text x="680" y="308" font-size="13" font-weight="800" fill="#133326">Martín P.</text>
+<text x="860" y="308" font-size="10.5" font-weight="500" fill="#4F5D54" text-anchor="end">20:30</text>
+<rect x="680" y="318" width="79.8" height="18" rx="9.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="688" y="330.6" font-size="10" font-weight="700" fill="#7A4E08">Por revisar</text>
+<rect x="632" y="358" width="246" height="68" rx="10" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<circle cx="656" cy="386" r="14" fill="#5A8763"/>
+<text x="680" y="384" font-size="13" font-weight="800" fill="#133326">Lucía F.</text>
+<text x="860" y="384" font-size="10.5" font-weight="500" fill="#4F5D54" text-anchor="end">19:58</text>
+<rect x="680" y="394" width="108.8" height="18" rx="9.0" fill="#E4EDE5" stroke="#3E6B4A" stroke-width="1"/>
+<text x="688" y="406.6" font-size="10" font-weight="700" fill="#3E6B4A">Confirmado #1041</text>
+<rect x="632" y="434" width="246" height="68" rx="10" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<circle cx="656" cy="462" r="14" fill="#5A8763"/>
+<text x="680" y="460" font-size="13" font-weight="800" fill="#133326">Diego S.</text>
+<text x="860" y="460" font-size="10.5" font-weight="500" fill="#4F5D54" text-anchor="end">19:40</text>
+<rect x="680" y="470" width="74.0" height="18" rx="9.0" fill="#EEE9DB" stroke="#76857A" stroke-width="1"/>
+<text x="688" y="482.6" font-size="10" font-weight="700" fill="#4F5D54">Sin pedido</text>
+<rect x="628" y="664" width="254" height="52" rx="0" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<circle cx="653.4" cy="681" r="7" fill="#133326" stroke="#133326" stroke-width="2"/>
+<text x="653.4" y="704" font-size="9.5" font-weight="800" fill="#133326" text-anchor="middle">Bandeja</text>
+<circle cx="704.1999999999999" cy="681" r="7" fill="none" stroke="#76857A" stroke-width="2"/>
+<text x="704.1999999999999" y="704" font-size="9.5" font-weight="500" fill="#4F5D54" text-anchor="middle">Pedidos</text>
+<circle cx="755.0" cy="681" r="7" fill="none" stroke="#76857A" stroke-width="2"/>
+<text x="755.0" y="704" font-size="9.5" font-weight="500" fill="#4F5D54" text-anchor="middle">Entregas</text>
+<circle cx="805.8" cy="681" r="7" fill="none" stroke="#76857A" stroke-width="2"/>
+<text x="805.8" y="704" font-size="9.5" font-weight="500" fill="#4F5D54" text-anchor="middle">Repart.</text>
+<circle cx="856.5999999999999" cy="681" r="7" fill="none" stroke="#76857A" stroke-width="2"/>
+<text x="856.5999999999999" y="704" font-size="9.5" font-weight="500" fill="#4F5D54" text-anchor="middle">Config.</text>
+<rect x="661.4" y="666" width="21.22" height="15" rx="7.5" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="669.4" y="676.74" font-size="9" font-weight="700" fill="#7A4E08">2</text>
+<rect x="928" y="118" width="254" height="40" rx="0" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="938" y="144" font-size="14" font-weight="800" fill="#133326">‹  Camila R.</text>
+<rect x="934" y="166" width="242" height="44" rx="10" fill="#FDF0D6" stroke="#B8710F" stroke-width="1.5"/>
+<text x="942" y="184" font-size="12" font-weight="800" fill="#7A4E08">Borrador por revisar</text>
+<text x="942" y="200" font-size="10.5" font-weight="500" fill="#7A4E08">Falta: dirección · 1 dato dudoso</text>
+<text x="1160" y="192" font-size="12" font-weight="800" fill="#3E6B4A" text-anchor="end">Abrir ›</text>
+<rect x="938" y="224" width="190" height="40" rx="10" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="948" y="248" font-size="10.5" font-weight="500" fill="#133326">Buenas! quiero hacer un pedido</text>
+<rect x="938" y="274" width="230" height="92" rx="10" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="948" y="296" font-size="11" font-weight="600" fill="#4F5D54">▶ ▮▮▯▮▮▯▮▮▯▮  0:14</text>
+<rect x="946" y="306" width="214" height="52" rx="6" fill="#EEE9DB"/>
+<text x="952" y="322" font-size="9.5" font-weight="700" fill="#4F5D54">Transcripción automática</text>
+<text x="952" y="338" font-size="10" font-weight="500" fill="#133326">“Dos pizzas de muzzarella, una fainá…”</text>
+<rect x="938" y="376" width="210" height="60" rx="10" fill="#FFFFFF" stroke="#AAD422" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="948" y="400" font-size="11" font-weight="700" fill="#133326">📍 Ubicación compartida</text>
+<text x="948" y="420" font-size="10" font-weight="500" fill="#4F5D54">Zona centro · Abrir en mapa</text>
+<rect x="938" y="608" width="234" height="40" rx="12" fill="#FFFFFF" stroke="#76857A" stroke-width="1" stroke-dasharray="5 3"/>
+<text x="948" y="633" font-size="11" font-weight="500" fill="#4F5D54">Responder (solo si Q-06)</text>
+<rect x="928" y="664" width="254" height="52" rx="0" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<circle cx="953.4" cy="681" r="7" fill="#133326" stroke="#133326" stroke-width="2"/>
+<text x="953.4" y="704" font-size="9.5" font-weight="800" fill="#133326" text-anchor="middle">Bandeja</text>
+<circle cx="1004.1999999999999" cy="681" r="7" fill="none" stroke="#76857A" stroke-width="2"/>
+<text x="1004.1999999999999" y="704" font-size="9.5" font-weight="500" fill="#4F5D54" text-anchor="middle">Pedidos</text>
+<circle cx="1055.0" cy="681" r="7" fill="none" stroke="#76857A" stroke-width="2"/>
+<text x="1055.0" y="704" font-size="9.5" font-weight="500" fill="#4F5D54" text-anchor="middle">Entregas</text>
+<circle cx="1105.8" cy="681" r="7" fill="none" stroke="#76857A" stroke-width="2"/>
+<text x="1105.8" y="704" font-size="9.5" font-weight="500" fill="#4F5D54" text-anchor="middle">Repart.</text>
+<circle cx="1156.6" cy="681" r="7" fill="none" stroke="#76857A" stroke-width="2"/>
+<text x="1156.6" y="704" font-size="9.5" font-weight="500" fill="#4F5D54" text-anchor="middle">Config.</text>
+<rect x="961.4" y="666" width="21.22" height="15" rx="7.5" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="969.4" y="676.74" font-size="9" font-weight="700" fill="#7A4E08">2</text>
+<rect x="1228" y="118" width="254" height="40" rx="0" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="1238" y="144" font-size="13" font-weight="800" fill="#133326">‹  Borrador · Camila R.</text>
+<rect x="1238" y="168" width="226.35999999999999" height="18" rx="9.0" fill="#E6F3BC" stroke="#1F5A33" stroke-width="1"/>
+<text x="1246" y="180.42" font-size="9.5" font-weight="700" fill="#1F5A33">✦</text>
+<text x="1258" y="180.42" font-size="9.5" font-weight="700" fill="#1F5A33">Armado por IA · requiere tu revisión</text>
+<rect x="1238" y="198" width="234" height="32" rx="8" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<text x="1248" y="219" font-size="11.5" font-weight="500" fill="#133326">2× Pizza muzzarella</text>
+<text x="1456" y="219" font-size="12" font-weight="700" fill="#1F5A33">✓</text>
+<rect x="1238" y="236" width="234" height="32" rx="8" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<text x="1248" y="257" font-size="11.5" font-weight="500" fill="#133326">1× Fainá</text>
+<text x="1456" y="257" font-size="12" font-weight="700" fill="#1F5A33">✓</text>
+<rect x="1238" y="274" width="234" height="54" rx="8" fill="#FDF0D6" stroke="#B8710F" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="1248" y="294" font-size="11.5" font-weight="700" fill="#7A4E08">1× Refresco 1,5 L</text>
+<text x="1248" y="312" font-size="10.5" font-weight="500" fill="#7A4E08">¿Cola o limón?   [Revisado]</text>
+<rect x="1408" y="280" width="59.31999999999999" height="16" rx="8.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="1416" y="291.24" font-size="9" font-weight="700" fill="#7A4E08">?</text>
+<text x="1428" y="291.24" font-size="9" font-weight="700" fill="#7A4E08">Revisá</text>
+<rect x="1238" y="338" width="234" height="36" rx="8" fill="#FDF0D6" stroke="#B8710F" stroke-width="2"/>
+<text x="1248" y="360" font-size="11.5" font-weight="700" fill="#7A4E08">Dirección</text>
+<rect x="1418" y="347" width="54.099999999999994" height="16" rx="8.0" fill="#FDF0D6" stroke="#B8710F" stroke-width="1"/>
+<text x="1426" y="358.24" font-size="9" font-weight="700" fill="#7A4E08">!</text>
+<text x="1438" y="358.24" font-size="9" font-weight="700" fill="#7A4E08">Falta</text>
+<text x="1238" y="392" font-size="11" font-weight="700" fill="#3E6B4A">Usar ubicación recibida</text>
+<rect x="1238" y="404" width="113.0" height="34" rx="8" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<text x="1246" y="425" font-size="11" font-weight="500" fill="#133326">Envío ✓</text>
+<rect x="1359.0" y="404" width="113.0" height="34" rx="8" fill="#FFFFFF" stroke="#76857A" stroke-width="1"/>
+<text x="1367.0" y="425" font-size="11" font-weight="500" fill="#133326">Efectivo ✓</text>
+<rect x="1228" y="576" width="254" height="140" rx="18" fill="#FFFFFF" stroke="#E7E1D2" stroke-width="1"/>
+<text x="1238" y="600" font-size="11" font-weight="700" fill="#7A4E08">Falta: dirección · Revisar: refresco</text>
+<rect x="1238" y="614" width="234" height="48" rx="12" fill="#E2DFD3" stroke="#C9C6BA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1355.0" y="643.04" font-size="14" font-weight="700" fill="#6B756E" text-anchor="middle">Confirmar pedido</text>
+<rect x="1238" y="668" width="90" height="36" rx="10" fill="none" stroke="#76857A" stroke-width="1"/>
+<text x="1283.0" y="690.14" font-size="11.5" font-weight="700" fill="#133326" text-anchor="middle">Rechazar</text>
+<text x="1470" y="691" font-size="11" font-weight="700" fill="#3E6B4A" text-anchor="end">Pedir dato ›</text>
+<circle cx="220" cy="196" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="220" y="200.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="544" cy="504" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="544" y="508.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="866" cy="650" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="866" y="654.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+<circle cx="1170" cy="176" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1170" y="180.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+<circle cx="1466" cy="606" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1466" y="610.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+<circle cx="35" cy="832" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="35" y="836.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="54" y="836.5" font-size="12" font-weight="500" fill="#133326">Tablet: dos columnas (lista + hilo); el borrador sube como hoja inferior sin perder el hilo</text>
+<circle cx="35" cy="854" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="35" y="858.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="54" y="858.5" font-size="12" font-weight="500" fill="#133326">La hoja inferior fija Confirmar y explica qué falta; objetivos ≥ 44 px</text>
+<circle cx="35" cy="876" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="35" y="880.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="54" y="880.5" font-size="12" font-weight="500" fill="#133326">Celular: navegación inferior de 5 ítems; una pantalla por nivel (lista → hilo → borrador)</text>
+<circle cx="775" cy="832" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="775" y="836.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="794" y="836.5" font-size="12" font-weight="500" fill="#133326">Aviso fijo en el hilo: abre el borrador sin perder el contexto</text>
+<circle cx="775" cy="854" r="11" fill="#133326" stroke="#FFFFFF" stroke-width="2"/>
+<text x="775" y="858.5" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="794" y="858.5" font-size="12" font-weight="500" fill="#133326">Confirmar siempre visible abajo (zona del pulgar), deshabilitado con motivo</text></svg>

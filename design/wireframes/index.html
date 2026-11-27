@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Llevi · Wireframes de baja fidelidad</title>
+<style>
+  :root { --green:#133326; --lime:#aad422; --cream:#fee8cb; --bg:#f7f4ec; --line:#e7e1d2; --muted:#4f5d54; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Plus Jakarta Sans", Inter, system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--green); line-height:1.5; }
+  header { background:var(--green); color:#fff; padding:20px 24px; }
+  header h1 { margin:0 0 4px; font-size:22px; }
+  header p { margin:0; color:var(--cream); font-size:14px; max-width:860px; }
+  main { max-width:1500px; margin:0 auto; padding:24px 16px 48px; }
+  nav ul { list-style:none; padding:0; margin:0 0 24px; display:flex; flex-wrap:wrap; gap:8px; }
+  nav a { display:inline-block; padding:8px 14px; border-radius:999px; background:#fff; border:1px solid var(--line); color:var(--green); text-decoration:none; font-weight:700; font-size:14px; }
+  nav a:focus-visible, nav a:hover { outline:2px solid var(--green); outline-offset:2px; }
+  section { margin:0 0 40px; }
+  h2 { font-size:18px; margin:0 0 4px; }
+  p.meta { margin:0 0 12px; color:var(--muted); font-size:14px; }
+  .frame { overflow-x:auto; background:#fff; border:1px solid var(--line); border-radius:16px; padding:8px; }
+  .frame img { display:block; max-width:none; width:100%; min-width:900px; height:auto; }
+  .note { background:#fdf0d6; color:#7a4e08; border-radius:12px; padding:12px 16px; font-size:14px; margin-bottom:24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Llevi · Wireframes de baja fidelidad</h1>
+  <p>Propuesta de UX/UI. Datos de ejemplo. Nada de lo acá dibujado es diseño final ni requisito: ver <code>docs/11-ux-specification.md</code> y <code>docs/02-user-flows.md</code>. Los marcadores [nutria] y los mapas son placeholders: faltan las exportaciones definitivas de la mascota y el proveedor de mapas (D-09) no está definido.</p>
+</header>
+<main>
+  <div class="note">Los estados de pedido y de entrega que aparecen son la <strong>propuesta</strong> del equipo (PROPOSED), no una decisión confirmada. Cada archivo SVG también se puede abrir por separado.</div>
+  <nav aria-label="Índice de wireframes">
+    <ul>
+      <li><a href="#w01">01 Bandeja y revisión</a></li>
+      <li><a href="#w02">02 Tablero de pedidos</a></li>
+      <li><a href="#w03">03 Entregas y asignación</a></li>
+      <li><a href="#w04">04 WhatsApp</a></li>
+      <li><a href="#w05">05 Repartidor</a></li>
+      <li><a href="#w06">06 Seguimiento del cliente</a></li>
+      <li><a href="#w07">07 Estados</a></li>
+      <li><a href="#w08">08 Responsive</a></li>
+    </ul>
+  </nav>
+
+  <section id="w01">
+    <h2>01 · Bandeja y revisión de borrador (P-03 / P-04)</h2>
+    <p class="meta">Revisión de un borrador de IA con campo dudoso y campo faltante; el botón Confirmar queda bloqueado y dice por qué.</p>
+    <div class="frame"><img src="01-panel-bandeja-revision.svg" alt="Bandeja del panel con conversación, hilo y borrador de pedido con campos dudosos y faltantes"></div>
+  </section>
+
+  <section id="w02">
+    <h2>02 · Pedidos: tablero (P-05)</h2>
+    <p class="meta">Columnas por estado de pedido; dos chips separados (pedido y entrega) en cada tarjeta.</p>
+    <div class="frame"><img src="02-panel-pedidos-tablero.svg" alt="Tablero de pedidos con columnas Por revisar, Confirmados, En preparación y Listos"></div>
+  </section>
+
+  <section id="w03">
+    <h2>03 · Entregas y detalle de pedido con asignación (P-07 / P-06)</h2>
+    <p class="meta">Excepciones primero; selector de repartidor con situación; ubicación aproximada solo con entrega activa.</p>
+    <div class="frame"><img src="03-panel-entregas-detalle-asignacion.svg" alt="Vista de Entregas y drawer de detalle de pedido con selector de repartidor"></div>
+  </section>
+
+  <section id="w04">
+    <h2>04 · Conexión de WhatsApp y desconexión (P-09b)</h2>
+    <p class="meta">Vinculación, conectado y desconectado (banner global persistente). Independiente del proveedor (D-02 / D-03 pendientes).</p>
+    <div class="frame"><img src="04-panel-whatsapp-conexion.svg" alt="Estados de la conexión de WhatsApp: vinculación por QR, conectado y desconectado con banner rojo"></div>
+  </section>
+
+  <section id="w05">
+    <h2>05 · App del repartidor (D-03 a D-07)</h2>
+    <p class="meta">Inicio, oferta, retiro, entrega, no pude entregar y finalizada; franjas de GPS y de falta de conexión.</p>
+    <div class="frame"><img src="05-repartidor-flujo.svg" alt="Seis pantallas de la app del repartidor"></div>
+  </section>
+
+  <section id="w06">
+    <h2>06 · Seguimiento del cliente (C-01 / C-02)</h2>
+    <p class="meta">Variantes por estado; información pública mínima; el mapa desaparece al terminar la entrega.</p>
+    <div class="frame"><img src="06-cliente-seguimiento.svg" alt="Cinco variantes de la página de seguimiento del cliente"></div>
+  </section>
+
+  <section id="w07">
+    <h2>07 · Estados de pedido y de entrega</h2>
+    <p class="meta">Máquinas de estado separadas, con el rol que ejecuta cada transición (PROPOSED).</p>
+    <div class="frame"><img src="07-estados-pedido-entrega.svg" alt="Diagrama de estados de pedido y de entrega con roles"></div>
+  </section>
+
+  <section id="w08">
+    <h2>08 · Panel responsive (tablet y celular)</h2>
+    <p class="meta">La bandeja en 768–1023 px y en celular.</p>
+    <div class="frame"><img src="08-panel-responsive.svg" alt="Bandeja del panel en tablet y en celular"></div>
+  </section>
+</main>
+</body>
+</html>

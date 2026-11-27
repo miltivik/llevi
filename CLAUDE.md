@@ -20,7 +20,10 @@ Plataforma de gestión de pedidos y entregas para comercios (restaurantes y come
 | Flujos de usuario | `docs/02-user-flows.md` |
 | Arquitectura y stack | `docs/03-architecture.md` |
 | Modelo de datos | `docs/04-data-model.md` (pendiente) |
-| Integraciones y riesgos | `docs/05-integrations.md` (pendiente) |
+| Integraciones y riesgos (WhatsApp, audio, IA) | `docs/05-integrations.md` |
+| Especificación UX y wireframes | `docs/11-ux-specification.md`, `design/wireframes/` |
+| Contratos de API / despliegue | `docs/12-api-contracts.md`, `docs/13-deployment-and-infrastructure.md` |
+| Auditoría y plan de trabajo | `docs/15-repository-audit.md` |
 | Identidad visual | `docs/06-visual-identity.md` y `design/` |
 | Decisiones y pendientes | `docs/08-decisions-and-open-questions.md` |
 
@@ -33,7 +36,7 @@ Cada decisión está **Confirmada**, **Propuesta**, **Pendiente de validación**
 ## Reglas de desarrollo
 
 - Trabajá en **tareas pequeñas**. Antes de modificar código, proponé un plan breve y esperá OK.
-- No inventes estados de pedido, estados de entrega ni flujos: usá los de `docs/02-user-flows.md`; si faltan, proponelos y preguntá.
+- No inventes estados de pedido, estados de entrega ni flujos: usá los de `docs/02-user-flows.md` (propuesta vigente, aún no aprobada: D-07b en `docs/08`); si faltan o cambian, proponelos y preguntá.
 - Pedido y entrega tienen **estados separados**.
 - Cada registro operativo pertenece a un comercio (`merchant_id`) o tiene una relación de acceso explícita. Nunca mezclar datos entre comercios.
 - Los borradores de pedido generados por IA **requieren revisión humana**; nunca confirmar automáticamente.
