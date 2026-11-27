@@ -1,10 +1,11 @@
 # 06 — Identidad visual
 
-> Versión 0.1. El nombre y la dirección visual son **provisionales**.
+> Versión 0.1. **Confirmado:** mascota nutria, personalidad equilibrada, concepto 3D con hoodie, y preferencia por el primer concepto visual. **Provisional:** nombre Llevi, paleta y tipografía.
 
 - **Nombre:** Llevi (provisional).
+- **Concepto visual elegido:** el primero que se presentó (la imagen aún debe guardarse en `design/references/mascot/`).
 - **Personalidad:** amigable, equilibrada y profesional.
-- **Mascota:** nutria. Concepto: estilo 3D, hoodie, rostro expresivo.
+- **Mascota (confirmada):** nutria. Concepto: estilo 3D, hoodie, rostro expresivo.
 - **Principios:** cercano, claro, moderno y no infantil.
 
 ## Paleta propuesta

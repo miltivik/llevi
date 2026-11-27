@@ -15,7 +15,7 @@
 
 ## Aclaraciones
 
-- La compatibilidad con **WhatsApp normal vía Evolution API** es un **objetivo a validar**, no una capacidad garantizada del MVP.
+- **Evolution API** con WhatsApp normal es la candidata prioritaria del prototipo, pero sigue siendo un **objetivo a validar** (estabilidad, riesgos de cuenta, viabilidad comercial), no una capacidad garantizada ni prometible a clientes.
 - "Proveedor probado" significa que el flujo de Llevi se verificó con ese proveedor antes de ofrecerlo a un comercio.
 - Todo trabajo fuera de esta tabla requiere decisión explícita.
 

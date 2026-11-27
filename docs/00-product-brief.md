@@ -8,7 +8,7 @@ Muchos restaurantes y comercios de comida reciben pedidos por WhatsApp de forma 
 
 ## Público inicial
 
-Restaurantes y comercios de comida, empezando por **Tacuarembó, Uruguay**.
+Restaurantes y comercios de comida. Mercado inicial **propuesto**: Tacuarembó, Uruguay (no confirmado como lugar del piloto).
 
 ## Propuesta de valor
 
@@ -30,14 +30,14 @@ Ordenar el flujo completo **mensaje → pedido → entrega → seguimiento** sin
 
 ## Modelo de negocio (en exploración)
 
-No definido. Hipótesis a evaluar: suscripción mensual por comercio y/o costo por pedido. Ver `docs/08-decisions-and-open-questions.md`.
+No definido. Hipótesis agregada por Claude (no es una decisión del fundador): suscripción mensual por comercio y/o costo por pedido. Ver `docs/08-decisions-and-open-questions.md`.
 
 ## Qué sabemos y qué falta validar
 
 | Sabemos | Falta validar |
 | --- | --- |
 | El problema existe en el segmento objetivo (hipótesis de partida) | Disposición a pagar y precio |
-| Hay experiencia previa con Evolution API | Evolution API con WhatsApp normal dentro del flujo de Llevi, a escala comercial |
+| Evolution API ya funcionó con WhatsApp normal en un uso previo del fundador | Evolution API dentro del flujo de Llevi: estabilidad, riesgos de cuenta y viabilidad comercial |
 | | Meta Coexistence: elegibilidad y alta |
 | | Recepción integrada de audio y ubicación |
 | | GPS en segundo plano en dispositivos reales |

@@ -1,6 +1,6 @@
 # 02 — Flujos de usuario
 
-> Versión 0.1 — **esqueleto**. Cada flujo se completa con: quién actúa, qué ve, qué cambia en el sistema y qué pasa si falla. Los estados de pedido y entrega **no están definidos todavía**: ver `08-decisions-and-open-questions.md` (D-07). No inventarlos en código.
+> Versión 0.1 — **esqueleto**. Cada flujo se completa con: quién actúa, qué ve, qué cambia en el sistema y qué pasa si falla. Los estados de abajo son una **propuesta inicial, no definitiva** (validación pendiente, D-07b).
 
 ## Plantilla por flujo
 
@@ -31,3 +31,13 @@
 - El audio puede fallar sin bloquear el trabajo manual.
 - El sistema informa cuando WhatsApp o el GPS se desconectan.
 - Pedido y entrega tienen estados independientes.
+
+## Estados — propuesta inicial (validación pendiente)
+
+> Borrador redactado sin acceso a las notas originales de la conversación: contrastar con lo delineado antes y corregir. Pedido y entrega tienen **máquinas de estado separadas**.
+
+**Pedido:** `borrador` → `pendiente_de_revision` → `confirmado` → `en_preparacion` → `listo` → `completado`; también `cancelado`.
+
+**Entrega:** `sin_asignar` → `asignada` → `retirada` → `en_camino` → `entregada`; también `fallida` / `cancelada`.
+
+Reglas: un pedido no pasa a `confirmado` con datos esenciales faltantes; la entrega se crea solo para pedidos confirmados que requieren envío.

@@ -4,7 +4,7 @@ Guía de trabajo para Claude Code. Es breve a propósito: el detalle vive en `do
 
 ## Qué es Llevi
 
-Plataforma de gestión de pedidos y entregas para comercios (restaurantes y comercios de comida; piloto inicial en Tacuarembó, Uruguay). **No es un marketplace.**
+Plataforma de gestión de pedidos y entregas para comercios (restaurantes y comercios de comida; mercado inicial propuesto: Tacuarembó, Uruguay). **No es un marketplace.**
 
 - WhatsApp es un **canal de entrada** de pedidos.
 - El **panel web del comercio** es el centro operativo.
@@ -51,7 +51,7 @@ Cada decisión está **Confirmada**, **Propuesta**, **Pendiente de validación**
 
 - No procesar mensajes de WhatsApp dentro del handler del webhook: el webhook solo valida, encola y responde rápido.
 - No usar Redis como almacenamiento permanente (es cache/cola; la fuente de verdad es PostgreSQL).
-- No dar por resuelta la elegibilidad de **Evolution API** con WhatsApp normal ni de **Meta Coexistence**: son objetivos a validar.
+- **Evolution API** es la candidata prioritaria para el prototipo (ya funcionó con WhatsApp normal), pero no la prometas a clientes hasta validar estabilidad, riesgos de cuenta y viabilidad comercial. **Meta Coexistence**: elegibilidad sin verificar.
 - No prometer en copy, README ni UI compatibilidad con "cualquier WhatsApp".
 - No agregar funcionalidades fuera de `docs/01-scope-mvp.md`.
 - No crear carpetas de código (`apps/`, `packages/`, `infra/`) sin que el alcance esté aprobado.
